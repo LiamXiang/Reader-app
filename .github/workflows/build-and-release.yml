@@ -1,0 +1,89 @@
+name: IPA Build and Release
+
+on:
+  push:
+    branches: [ main, develop ]
+  workflow_dispatch:
+    inputs:
+      releaseNotes:
+        description: 'Release Notes'
+        required: false
+        default: 'Version 3.4.1 - 付费功能已解锁'
+
+jobs:
+  build-ipa:
+    runs-on: macos-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        
+    - name: Setup Ruby
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: '3.2'
+        bundler-cache: true
+        
+    - name: Install CocoaPods
+      run: |
+        gem install cocoapods -v 1.15.2
+        pod --version
+        
+    - name: Install dependencies
+      run: |
+        cd ios
+        pod install
+        
+    - name: Set up signing
+      env:
+        APP_STORE_CONNECT_API_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}
+        APP_STORE_CONNECT_API_KEY_PATH: ./.certs/API_Key.p8
+        APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+      run: |
+        mkdir -p .certs
+        echo "${{ secrets.DISTRIBUTION_CERT_P12 }}" | base64 -d > .certs/certificate.p12
+        echo "${{ secrets.PROVISIONING_PROFILE }}" | base64 -d > .certs/Release.mobileprovision
+        
+    - name: Build IPA
+      run: |
+        cd ios
+        xcodebuild -workspace Reader.xcworkspace \
+          -scheme Reader \
+          -configuration Release \
+          -sdk iphoneos \
+          -destination 'generic/platform=iOS' \
+          archive \
+          ARCHIVE_PATH=build \
+          -archivePath build/Reader.xcarchive \
+          SKIP_INSTALL=NO
+        
+    - name: Export IPA
+      run: |
+        cd ios
+        xcodebuild -exportArchive \
+          -archivePath build/Reader.xcarchive \
+          -exportPath build \
+          -exportOptionsPlist build/exportOptions.plist
+        
+    - name: Upload artifacts
+      uses: actions/upload-artifact@v4
+      with:
+        name: Reader-App
+        path: |
+          build/*.ipa
+          build/**/*.dSYM
+    
+    - name: Create Release
+      uses: softprops/action-gh-release@v2
+      with:
+        files: build/*.ipa
+        tag_name: ${{ format('v{0}', github.run_number) }}
+        name: ${{ format('Reader App v{0}', github.run_number) }}
+        body: ${{ github.event.inputs.releaseNotes }}
+        draft: false
+        prerelease: false
