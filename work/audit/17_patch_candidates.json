@@ -1,0 +1,178 @@
+[
+  {
+    "sel": "checkEventLimit",
+    "imp": 4324819604,
+    "imp_hex": "0x101c78294",
+    "classes": [
+      "MobClickInternal"
+    ]
+  },
+  {
+    "sel": "checkTrialOrIntroDiscountEligibility:completion:",
+    "imp": 4320673416,
+    "imp_hex": "0x101883e88",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "checkTrialOrIntroDiscountEligibilityForProduct:completion:",
+    "imp": 4320674740,
+    "imp_hex": "0x1018843b4",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "checkTrialOrIntroDiscountEligibilityWithProduct:completionHandler:",
+    "imp": 4320675092,
+    "imp_hex": "0x101884514",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "checkTrialOrIntroDiscountEligibilityWithProductIdentifiers:completionHandler:",
+    "imp": 4320673800,
+    "imp_hex": "0x101884008",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "checkTrialOrIntroductoryPriceEligibility:completion:",
+    "imp": 4318729156,
+    "imp_hex": "0x1016a93c4",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "getProductsWithIdentifiers:completion:",
+    "imp": 4320669668,
+    "imp_hex": "0x101882fe4",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "getPromotionalOfferForProductDiscount:withProduct:withCompletion:",
+    "imp": 4320675684,
+    "imp_hex": "0x101884764",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "getStorefrontWithCompletion:",
+    "imp": 4320667324,
+    "imp_hex": "0x1018826bc",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "getStorefrontWithCompletionHandler:",
+    "imp": 4320667416,
+    "imp_hex": "0x101882718",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "hasFeature:version:",
+    "imp": 4313757196,
+    "imp_hex": "0x1011eb60c",
+    "classes": [
+      "AppleSucksDOMImplementation"
+    ]
+  },
+  {
+    "sel": "isActive",
+    "imp": 4318362404,
+    "imp_hex": "0x10164fb24",
+    "classes": [
+      "RCSubscriptionInfo"
+    ]
+  },
+  {
+    "sel": "isActive",
+    "imp": 4320430376,
+    "imp_hex": "0x101848928",
+    "classes": [
+      "RCEntitlementInfo"
+    ]
+  },
+  {
+    "sel": "isActiveInAnyEnvironment",
+    "imp": 4320425104,
+    "imp_hex": "0x101847490",
+    "classes": [
+      "RCEntitlementInfo"
+    ]
+  },
+  {
+    "sel": "isActiveInCurrentEnvironment",
+    "imp": 4320424916,
+    "imp_hex": "0x1018473d4",
+    "classes": [
+      "RCEntitlementInfo"
+    ]
+  },
+  {
+    "sel": "isSubscribedWithIdentifier:",
+    "imp": 4315524168,
+    "imp_hex": "0x10139ac48",
+    "classes": [
+      "_TtC22IQKeyboardNotification22IQKeyboardNotification"
+    ]
+  },
+  {
+    "sel": "isSubscribedWithIdentifier:",
+    "imp": 4315531356,
+    "imp_hex": "0x10139c85c",
+    "classes": [
+      "_TtC27IQTextInputViewNotification27IQTextInputViewNotification"
+    ]
+  },
+  {
+    "sel": "isSupportedFeature:version:",
+    "imp": 4313776376,
+    "imp_hex": "0x1011f00f8",
+    "classes": [
+      "Node"
+    ]
+  },
+  {
+    "sel": "shouldPurchasePromoProduct:defermentBlock:",
+    "imp": 4318729400,
+    "imp_hex": "0x1016a94b8",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "shouldShowPriceConsent",
+    "imp": 4320694240,
+    "imp_hex": "0x101888fe0",
+    "classes": [
+      "RCPurchases"
+    ]
+  },
+  {
+    "sel": "willRenew",
+    "imp": 4318362448,
+    "imp_hex": "0x10164fb50",
+    "classes": [
+      "RCSubscriptionInfo"
+    ]
+  },
+  {
+    "sel": "willRenew",
+    "imp": 4320419276,
+    "imp_hex": "0x101845dcc",
+    "classes": [
+      "RCEntitlementInfo"
+    ]
+  }
+]

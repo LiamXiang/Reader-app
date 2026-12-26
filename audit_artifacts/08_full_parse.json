@@ -1,0 +1,3118 @@
+{
+  "objc_classes_count": 0,
+  "key_classes": {},
+  "swift_fields": {
+    "payload": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4330891192,
+        "field_va": 4330454781
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331047276,
+        "field_va": 4330619365
+      },
+      {
+        "mangledType": "\u0002é7",
+        "flags": 0,
+        "fd_va": 4331060440,
+        "field_va": 4330634670
+      },
+      {
+        "mangledType": "\u0002é7",
+        "flags": 0,
+        "fd_va": 4331060480,
+        "field_va": 4330634670
+      },
+      {
+        "mangledType": "\u0002é7",
+        "flags": 0,
+        "fd_va": 4331060660,
+        "field_va": 4330634670
+      },
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331062060,
+        "field_va": 4330636294
+      },
+      {
+        "mangledType": "SDySSypG",
+        "flags": 0,
+        "fd_va": 4331224184,
+        "field_va": 4330788337
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331287968,
+        "field_va": 4330829758
+      }
+    ],
+    "planName": [
+      {
+        "mangledType": "SS",
+        "flags": 2,
+        "fd_va": 4330891280,
+        "field_va": 4330454809
+      }
+    ],
+    "paymentRequired": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330913100,
+        "field_va": 4330476842
+      }
+    ],
+    "payloadTooLarge": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330913100,
+        "field_va": 4330477011
+      }
+    ],
+    "plan": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330914140,
+        "field_va": 4330477736
+      }
+    ],
+    "groupMembers": [
+      {
+        "mangledType": "Say\u0002 9",
+        "flags": 2,
+        "fd_va": 4330935588,
+        "field_va": 4330493369
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330935976,
+        "field_va": 4330493369
+      }
+    ],
+    "sendMemberActivityRecordName_zh_cn": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4330938928,
+        "field_va": 4330496512
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330939544,
+        "field_va": 4330496512
+      }
+    ],
+    "sendMemberActivityRecordName_en": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4330938928,
+        "field_va": 4330496560
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330939544,
+        "field_va": 4330496560
+      }
+    ],
+    "sendMemberActivityRecordName_ja": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4330938928,
+        "field_va": 4330496592
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330939544,
+        "field_va": 4330496592
+      }
+    ],
+    "isVip": [
+      {
+        "mangledType": "Sb",
+        "flags": 2,
+        "fd_va": 4330942448,
+        "field_va": 4330500427
+      }
+    ],
+    "sendMemberActivity": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330942732,
+        "field_va": 4330500896
+      }
+    ],
+    "groupMemberKey": [
+      {
+        "mangledType": "SS",
+        "flags": 2,
+        "fd_va": 4330965528,
+        "field_va": 4330528625
+      }
+    ],
+    "planHeader": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330971552,
+        "field_va": 4330535802
+      }
+    ],
+    "latestPurchaseDate": [
+      {
+        "mangledType": "\u0002W9",
+        "flags": 2,
+        "fd_va": 4330980944,
+        "field_va": 4330546912
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330981080,
+        "field_va": 4330546912
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331274640,
+        "field_va": 4330816480
+      }
+    ],
+    "isTrial": [
+      {
+        "mangledType": "Sb",
+        "flags": 2,
+        "fd_va": 4330980944,
+        "field_va": 4330546958
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4330981080,
+        "field_va": 4330546958
+      }
+    ],
+    "serviceForMember": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331005764,
+        "field_va": 4330575024
+      }
+    ],
+    "storedCoreTextAnchorPayload": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331018504,
+        "field_va": 4330590672
+      }
+    ],
+    "groupMember": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331029156,
+        "field_va": 4330604632
+      }
+    ],
+    "fallbackPlan": [
+      {
+        "mangledType": "\u0001\u001bnSg",
+        "flags": 2,
+        "fd_va": 4331037396,
+        "field_va": 4330613791
+      }
+    ],
+    "payloadJSON": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331051468,
+        "field_va": 4330621393
+      }
+    ],
+    "nativePlan": [
+      {
+        "mangledType": "\u0001lSg",
+        "flags": 0,
+        "fd_va": 4331056116,
+        "field_va": 4330629941
+      }
+    ],
+    "auditsGenericPayload": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331060660,
+        "field_va": 4330634800
+      }
+    ],
+    "only_vip": [
+      {
+        "mangledType": "SbSg",
+        "flags": 0,
+        "fd_va": 4331097132,
+        "field_va": 4330662637
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331097308,
+        "field_va": 4330662637
+      }
+    ],
+    "trialStatus": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331098236,
+        "field_va": 4330663009
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098312,
+        "field_va": 4330663009
+      },
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331098472,
+        "field_va": 4330663087
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098552,
+        "field_va": 4330663087
+      }
+    ],
+    "trialDuration": [
+      {
+        "mangledType": "Si",
+        "flags": 0,
+        "fd_va": 4331098236,
+        "field_va": 4330663021
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098312,
+        "field_va": 4330663021
+      },
+      {
+        "mangledType": "Si",
+        "flags": 0,
+        "fd_va": 4331098472,
+        "field_va": 4330663099
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098552,
+        "field_va": 4330663099
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331277768,
+        "field_va": 4330819756
+      }
+    ],
+    "trialStartTime": [
+      {
+        "mangledType": "SdSg",
+        "flags": 0,
+        "fd_va": 4331098236,
+        "field_va": 4330663035
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098312,
+        "field_va": 4330663035
+      },
+      {
+        "mangledType": "Si",
+        "flags": 0,
+        "fd_va": 4331098472,
+        "field_va": 4330663113
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331098552,
+        "field_va": 4330663113
+      }
+    ],
+    "whenUnlocked": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331146432,
+        "field_va": 4330702887
+      }
+    ],
+    "afterFirstUnlock": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331146432,
+        "field_va": 4330702912
+      }
+    ],
+    "whenUnlockedThisDeviceOnly": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331146432,
+        "field_va": 4330702976
+      }
+    ],
+    "afterFirstUnlockThisDeviceOnly": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331146432,
+        "field_va": 4330703008
+      }
+    ],
+    "missingEntitlement": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331146864,
+        "field_va": 4330705184
+      }
+    ],
+    "rewardEntitlementId": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331194768,
+        "field_va": 4330745488
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331195044,
+        "field_va": 4330745904
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331195512,
+        "field_va": 4330745904
+      }
+    ],
+    "rewardEntitlementExpiresAt": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331194768,
+        "field_va": 4330745520
+      }
+    ],
+    "entitlement": [
+      {
+        "mangledType": "\u0002\u000b6",
+        "flags": 0,
+        "fd_va": 4331196048,
+        "field_va": 4330746280
+      },
+      {
+        "mangledType": "\u0001\u001b",
+        "flags": 0,
+        "fd_va": 4331196288,
+        "field_va": 4330746419
+      },
+      {
+        "mangledType": "\u0001\u001f",
+        "flags": 0,
+        "fd_va": 4331250048,
+        "field_va": 4330805507
+      }
+    ],
+    "productEntitlementMapping": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331198536,
+        "field_va": 4330748096
+      }
+    ],
+    "productEntitlementMappingLastUpdated": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331198536,
+        "field_va": 4330748128
+      }
+    ],
+    "changePlans": [
+      {
+        "mangledType": "Say\u0001f\u001eG",
+        "flags": 0,
+        "fd_va": 4331200260,
+        "field_va": 4330749777
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331202192,
+        "field_va": 4330749777
+      },
+      {
+        "mangledType": "Say\u0001#G",
+        "flags": 0,
+        "fd_va": 4331237936,
+        "field_va": 4330799230
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331238176,
+        "field_va": 4330799230
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331239512,
+        "field_va": 4330799230
+      }
+    ],
+    "restorePurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330749936
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331255008,
+        "field_va": 4330807296
+      }
+    ],
+    "goingToCheckPurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750544
+      }
+    ],
+    "checkPastPurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750576
+      }
+    ],
+    "purchasesRecovered": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750608
+      }
+    ],
+    "purchasesRestoring": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750640
+      }
+    ],
+    "purchasesRecoveredExplanation": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750672
+      }
+    ],
+    "purchasesNotFound": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750704
+      }
+    ],
+    "purchasesNotRecoveredExplanation": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750736
+      }
+    ],
+    "seeAllPurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750843
+      }
+    ],
+    "purchaseInfoPurchasedOnDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750864
+      }
+    ],
+    "purchaseInfoExpiredOnDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750896
+      }
+    ],
+    "purchaseInfoRenewsOnDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750928
+      }
+    ],
+    "purchaseInfoExpiresOnDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330750960
+      }
+    ],
+    "otherPurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751045
+      }
+    ],
+    "dateWhenAppWasPurchased": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751088
+      }
+    ],
+    "purchaseHistory": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751119
+      }
+    ],
+    "sharedThroughFamilyMember": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751136
+      }
+    ],
+    "trialPeriod": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751234
+      }
+    ],
+    "historyLatestPurchaseDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751312
+      }
+    ],
+    "typeOneTimePurchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330751776
+      }
+    ],
+    "freeTrialUntilDate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752192
+      }
+    ],
+    "badgeTrialCancelled": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752288
+      }
+    ],
+    "badgeFreeTrial": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752308
+      }
+    ],
+    "purchasesSectionTitle": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752416
+      }
+    ],
+    "promoOfferButtonFreeTrial": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752592
+      }
+    ],
+    "promoOfferButtonUpfrontPayment": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331200400,
+        "field_va": 4330752672
+      }
+    ],
+    "missingPurchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331202192,
+        "field_va": 4330752865
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331238176,
+        "field_va": 4330799377
+      }
+    ],
+    "displayPurchaseHistoryLink": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331202796,
+        "field_va": 4330753248
+      },
+      {
+        "mangledType": "SbSg",
+        "flags": 0,
+        "fd_va": 4331238844,
+        "field_va": 4330799776
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331240216,
+        "field_va": 4330799776
+      }
+    ],
+    "activeEntitlements": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331203000,
+        "field_va": 4330753424
+      },
+      {
+        "mangledType": "SbSg",
+        "flags": 0,
+        "fd_va": 4331238984,
+        "field_va": 4330799936
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331239168,
+        "field_va": 4330799936
+      }
+    ],
+    "enteredOfflineEntitlementsMode": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754320
+      }
+    ],
+    "errorEnteringOfflineEntitlementsMode": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754352
+      }
+    ],
+    "applePurchaseAttempt": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754400
+      }
+    ],
+    "applePurchaseIntentReceived": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754432
+      }
+    ],
+    "purchaseStarted": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754694
+      }
+    ],
+    "purchaseResult": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754710
+      },
+      {
+        "mangledType": "\u0001k\u001dSg",
+        "flags": 0,
+        "fd_va": 4331205440,
+        "field_va": 4330754710
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205948,
+        "field_va": 4330754710
+      }
+    ],
+    "syncPurchasesStarted": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754736
+      }
+    ],
+    "syncPurchasesResult": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754768
+      }
+    ],
+    "restorePurchasesStarted": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754800
+      }
+    ],
+    "restorePurchasesResult": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754832
+      }
+    ],
+    "appleTrialOrIntroEligibilityRequest": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331204984,
+        "field_va": 4330754912
+      }
+    ],
+    "oneTimePurchaseFound": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205388,
+        "field_va": 4330755104
+      }
+    ],
+    "noEntitlementMappingAvailable": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205388,
+        "field_va": 4330755136
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331249748,
+        "field_va": 4330805216
+      }
+    ],
+    "offlineEntitlementErrorReason": [
+      {
+        "mangledType": "\u0001\u001dSg",
+        "flags": 0,
+        "fd_va": 4331205440,
+        "field_va": 4330755408
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205948,
+        "field_va": 4330755408
+      }
+    ],
+    "hadUnsyncedPurchasesBefore": [
+      {
+        "mangledType": "SbSg",
+        "flags": 0,
+        "fd_va": 4331205440,
+        "field_va": 4330755680
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205948,
+        "field_va": 4330755680
+      },
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331210948,
+        "field_va": 4330761296
+      }
+    ],
+    "purchaseDate": [
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331205440,
+        "field_va": 4330755890
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331205948,
+        "field_va": 4330755890
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331210320,
+        "field_va": 4330760384
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331212632,
+        "field_va": 4330763010
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331212880,
+        "field_va": 4330763010
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331213424,
+        "field_va": 4330763905
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331214320,
+        "field_va": 4330765285
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331224080,
+        "field_va": 4330788274
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331240636,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331240908,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331241020,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241380,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241652,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241756,
+        "field_va": 4330800385
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331242456,
+        "field_va": 4330801186
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331242600,
+        "field_va": 4330801186
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331281816,
+        "field_va": 4330824530
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331284636,
+        "field_va": 4330826802
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331284952,
+        "field_va": 4330827202
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331286016,
+        "field_va": 4330828290
+      }
+    ],
+    "purchaseBelongsToOtherUser": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207288,
+        "field_va": 4330757280
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207620,
+        "field_va": 4330758576
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331290248,
+        "field_va": 4330831984
+      }
+    ],
+    "cannotTransferPurchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207620,
+        "field_va": 4330757744
+      }
+    ],
+    "invalidPaymentModeOrIntroPriceNotProvided": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207620,
+        "field_va": 4330757840
+      }
+    ],
+    "purchasedProductMissingInAppleReceipt": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207620,
+        "field_va": 4330758464
+      }
+    ],
+    "productAlreadyPurchased": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331207620,
+        "field_va": 4330758512
+      }
+    ],
+    "paywalls": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331209960,
+        "field_va": 4330760163
+      },
+      {
+        "mangledType": "\u0001\u001cSg",
+        "flags": 0,
+        "fd_va": 4331248128,
+        "field_va": 4330804046
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331248348,
+        "field_va": 4330804046
+      }
+    ],
+    "customPaywalls": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331209960,
+        "field_va": 4330760187
+      }
+    ],
+    "offlineEntitlements": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331210556,
+        "field_va": 4330760848
+      },
+      {
+        "mangledType": "\u0002[5",
+        "flags": 0,
+        "fd_va": 4331225536,
+        "field_va": 4330789520
+      }
+    ],
+    "entitlementVerification": [
+      {
+        "mangledType": "\u00025",
+        "flags": 2,
+        "fd_va": 4331210608,
+        "field_va": 4330760880
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331210696,
+        "field_va": 4330760880
+      }
+    ],
+    "offlineEntitlementsManager": [
+      {
+        "mangledType": "\u0002;5",
+        "flags": 0,
+        "fd_va": 4331210760,
+        "field_va": 4330760992
+      }
+    ],
+    "usedOfflineEntitlements": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331210948,
+        "field_va": 4330761328
+      }
+    ],
+    "internalPayload": [
+      {
+        "mangledType": "\u0002w6",
+        "flags": 0,
+        "fd_va": 4331212132,
+        "field_va": 4330762536
+      }
+    ],
+    "inAppPurchases": [
+      {
+        "mangledType": "Say\u00025",
+        "flags": 0,
+        "fd_va": 4331212320,
+        "field_va": 4330762876
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331212508,
+        "field_va": 4330762876
+      }
+    ],
+    "originalPurchaseDate": [
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331212632,
+        "field_va": 4330763024
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331212880,
+        "field_va": 4330763024
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331213424,
+        "field_va": 4330763952
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331240512,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331240636,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 2,
+        "fd_va": 4331240908,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241256,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241380,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241756,
+        "field_va": 4330800272
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331274640,
+        "field_va": 4330816512
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331282748,
+        "field_va": 4330825632
+      },
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331283068,
+        "field_va": 4330825888
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331283288,
+        "field_va": 4330825888
+      }
+    ],
+    "isInTrialPeriod": [
+      {
+        "mangledType": "SbSg",
+        "flags": 0,
+        "fd_va": 4331212632,
+        "field_va": 4330763089
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331212880,
+        "field_va": 4330763089
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331213424,
+        "field_va": 4330764049
+      }
+    ],
+    "inAppPurchaseBuilder": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331213084,
+        "field_va": 4330763360
+      }
+    ],
+    "inAppPurchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331213224,
+        "field_va": 4330763621
+      }
+    ],
+    "receipt_subscription_purchase_equals_expiration": [
+      {
+        "mangledType": "SS17productIdentifier_\u00026",
+        "flags": 0,
+        "fd_va": 4331213828,
+        "field_va": 4330764464
+      }
+    ],
+    "local_receipt_missing_purchase": [
+      {
+        "mangledType": "\u0002C5",
+        "flags": 0,
+        "fd_va": 4331213828,
+        "field_va": 4330764512
+      }
+    ],
+    "inAppPurchaseParsingError": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331214156,
+        "field_va": 4330765088
+      }
+    ],
+    "purchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331215056,
+        "field_va": 4330765885
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331280944,
+        "field_va": 4330823753
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331286152,
+        "field_va": 4330828442
+      }
+    ],
+    "rcPurchaseSuccess": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331215056,
+        "field_va": 4330765936
+      }
+    ],
+    "invalid_virtual_currency_payload": [
+      {
+        "mangledType": "SSSg4code_SiSg6amountt",
+        "flags": 0,
+        "fd_va": 4331215220,
+        "field_va": 4330766032
+      }
+    ],
+    "invalid_entitlement_payload": [
+      {
+        "mangledType": "SSSg10identifier_t",
+        "flags": 0,
+        "fd_va": 4331215220,
+        "field_va": 4330766080
+      }
+    ],
+    "reward_verification_entitlement_caching_customer_info": [
+      {
+        "mangledType": "SS13transactionID_t",
+        "flags": 0,
+        "fd_va": 4331215220,
+        "field_va": 4330766640
+      }
+    ],
+    "malformed_reward_verification_reward_payload": [
+      {
+        "mangledType": "SS4type_t",
+        "flags": 0,
+        "fd_va": 4331215920,
+        "field_va": 4330768128
+      }
+    ],
+    "purchases_init": [
+      {
+        "mangledType": "\u0002K5",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769136
+      }
+    ],
+    "purchases_deinit": [
+      {
+        "mangledType": "\u000215",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769152
+      }
+    ],
+    "configuring_purchases_proxy_url_set": [
+      {
+        "mangledType": "SS3url_t",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769184
+      }
+    ],
+    "purchase_instance_already_set": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769568
+      }
+    ],
+    "autoSyncPurchasesDisabled": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769728
+      }
+    ],
+    "custom_entitlements_computation_enabled": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769856
+      }
+    ],
+    "custom_entitlements_computation_enabled_but_no_app_user_id": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769904
+      }
+    ],
+    "sk2_required_for_swiftui_paywalls": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330769968
+      }
+    ],
+    "record_purchase_requires_purchases_made_by_my_app": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330770016
+      }
+    ],
+    "sk2_invalid_inapp_purchase_key": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216392,
+        "field_va": 4330770080
+      }
+    ],
+    "sending_customerinfo_with_changed_active_entitlements_to_delegate": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331216804,
+        "field_va": 4330771056
+      }
+    ],
+    "payments_not_authorized": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331217820,
+        "field_va": 4330773456
+      }
+    ],
+    "product_already_purchased": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331218056,
+        "field_va": 4330773824
+      }
+    ],
+    "simulated_store_invalid_trial_period": [
+      {
+        "mangledType": "SS9productId_SS14periodDurationt",
+        "flags": 0,
+        "fd_va": 4331219108,
+        "field_va": 4330776960
+      }
+    ],
+    "product_entitlement_mapping_fetching_error": [
+      {
+        "mangledType": "\u0002",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330777648
+      }
+    ],
+    "purchased_products_fetched": [
+      {
+        "mangledType": "Si5count_t",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330777872
+      }
+    ],
+    "purchased_products_returning_cache": [
+      {
+        "mangledType": "Si5count_t",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330777904
+      }
+    ],
+    "offline_entitlements_not_available": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330777952
+      }
+    ],
+    "product_entitlement_mapping_stale_updating": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778000
+      }
+    ],
+    "product_entitlement_mapping_updated_from_network": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778048
+      }
+    ],
+    "product_entitlement_mapping_unavailable": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778112
+      }
+    ],
+    "computing_offline_customer_info_with_no_entitlement_mapping": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778160
+      }
+    ],
+    "purchased_products_fetching": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778320
+      }
+    ],
+    "purchased_products_fetching_too_slow": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778352
+      }
+    ],
+    "purchased_products_invalidating_cache": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219508,
+        "field_va": 4330778400
+      }
+    ],
+    "caching_purchase_initiated_paywall": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219728,
+        "field_va": 4330779472
+      }
+    ],
+    "clearing_purchase_initiated_paywall": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219728,
+        "field_va": 4330779520
+      }
+    ],
+    "missing_product_id_for_paywall_event": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331219728,
+        "field_va": 4330779568
+      }
+    ],
+    "purchases_orchestrator_init": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780048
+      }
+    ],
+    "purchases_orchestrator_deinit": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780080
+      }
+    ],
+    "entitlements_revoked_syncing_purchases": [
+      {
+        "mangledType": "SaySSG18productIdentifiers_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780112
+      }
+    ],
+    "entitlement_expired_outside_grace_period": [
+      {
+        "mangledType": "\u00026",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780160
+      }
+    ],
+    "paymentqueue_revoked_entitlements_for_product_identifiers": [
+      {
+        "mangledType": "SaySSG18productIdentifiers_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780320
+      }
+    ],
+    "paymentqueue_adding_payment": [
+      {
+        "mangledType": "So14SKPaymentQueueC_So0A0Ct",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780384
+      }
+    ],
+    "paymentqueue_removed_transaction": [
+      {
+        "mangledType": "So28SKPaymentTransactionObserver_p_So0aB0Ct",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780416
+      }
+    ],
+    "paymentqueue_removed_transaction_no_callbacks_found": [
+      {
+        "mangledType": "So28SKPaymentTransactionObserver_p_So0aB0CSb12observerModet",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780464
+      }
+    ],
+    "paymentqueue_updated_transaction": [
+      {
+        "mangledType": "So28SKPaymentTransactionObserver_p_So0aB0Ct",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780528
+      }
+    ],
+    "purchasing_product": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780576
+      }
+    ],
+    "purchased_product": [
+      {
+        "mangledType": "SS17productIdentifier_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780608
+      }
+    ],
+    "product_purchase_failed": [
+      {
+        "mangledType": "SS17productIdentifier_\u0002\t|6",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780640
+      }
+    ],
+    "promo_purchase_product_not_found": [
+      {
+        "mangledType": "SS17productIdentifier_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330780752
+      }
+    ],
+    "unknown_purchase_result": [
+      {
+        "mangledType": "SS6result_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781040
+      }
+    ],
+    "begin_refund_no_entitlement_found": [
+      {
+        "mangledType": "SSSg13entitlementID_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781072
+      }
+    ],
+    "sk2_queue_receipt_post_waiting_for_purchase": [
+      {
+        "mangledType": "SS9productID_t",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781216
+      }
+    ],
+    "cannot_purchase_product_appstore_configuration_error": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781616
+      }
+    ],
+    "purchasing_with_observer_mode_and_finish_transactions_false_warning": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781680
+      }
+    ],
+    "purchases_synced": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781856
+      }
+    ],
+    "skpayment_missing_from_skpaymenttransaction": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781888
+      }
+    ],
+    "skpayment_missing_product_identifier": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330781936
+      }
+    ],
+    "could_not_purchase_product_id_not_found": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782032
+      }
+    ],
+    "payment_identifier_nil": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782080
+      }
+    ],
+    "purchases_nil": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782103
+      }
+    ],
+    "purchases_delegate_set_multiple_times": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782128
+      }
+    ],
+    "purchases_delegate_set_to_nil": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782176
+      }
+    ],
+    "product_unpurchased_or_missing": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782240
+      }
+    ],
+    "begin_refund_no_active_entitlement": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782272
+      }
+    ],
+    "begin_refund_multiple_active_entitlements": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782320
+      }
+    ],
+    "payment_queue_wrapper_delegate_call_sk1_enabled": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782400
+      }
+    ],
+    "restorepurchases_called_with_allow_sharing_appstore_account_false": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782448
+      }
+    ],
+    "unable_to_find_root_view_controller_for_simulated_purchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782528
+      }
+    ],
+    "sync_purchases_simulated_store": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782592
+      }
+    ],
+    "restore_purchases_simulated_store": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782624
+      }
+    ],
+    "simulating_purchase_success": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331220248,
+        "field_va": 4330782672
+      }
+    ],
+    "signature_payload_failed_creation": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221492,
+        "field_va": 4330784272
+      }
+    ],
+    "signed_payload_missing": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221492,
+        "field_va": 4330784320
+      }
+    ],
+    "skunknown_payment_mode": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784512
+      }
+    ],
+    "sk2_purchasing_added_promotional_offer_option": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784544
+      }
+    ],
+    "sk2_purchasing_added_winback_offer_option": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784592
+      }
+    ],
+    "sk2_purchasing_added_custom_promotional_offer_jws": [
+      {
+        "mangledType": "SS7offerID_t",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784640
+      }
+    ],
+    "sk2_purchasing_added_uuid_option": [
+      {
+        "mangledType": "\u0002\r6",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784704
+      }
+    ],
+    "sk1_payment_queue_too_many_transactions": [
+      {
+        "mangledType": "Si5count_Sb9isSandboxt",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330784960
+      }
+    ],
+    "sk1_does_not_support_billing_plans": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785072
+      }
+    ],
+    "sk2_receipt_missing_purchase": [
+      {
+        "mangledType": "SS13transactionId_t",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785408
+      }
+    ],
+    "skunknown_purchase_result": [
+      {
+        "mangledType": "SS",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785536
+      }
+    ],
+    "sk2_purchase_did_not_error_but_expiration_date_is_in_past": [
+      {
+        "mangledType": "\u0002ӑ6",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785568
+      }
+    ],
+    "sk2_unrecognized_billing_plan_identifer": [
+      {
+        "mangledType": "SS21billingPlanIdentifier_t",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785632
+      }
+    ],
+    "sk2_no_billing_plan_found": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785680
+      }
+    ],
+    "sk2_user_not_eligible_for_billing_plan": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785744
+      }
+    ],
+    "sk2_billing_plans_are_unavailable_on_this_os_version": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785840
+      }
+    ],
+    "sk2_applying_billing_plan": [
+      {
+        "mangledType": "SS15billingPlanType_t",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785904
+      }
+    ],
+    "sk2_user_not_eligible_for_billing_plan_at_purchase_time": [
+      {
+        "mangledType": "SS15billingPlanType_t",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330785936
+      }
+    ],
+    "sk2_purchasing_added_custom_introductory_offer_eligibility_jws": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330786224
+      }
+    ],
+    "sk2_observing_purchase_intents": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330786464
+      }
+    ],
+    "sk2_sync_purchases_no_transaction_or_apptransaction_found": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331221688,
+        "field_va": 4330786528
+      }
+    ],
+    "error_redeeming_web_purchase": [
+      {
+        "mangledType": "\u0002",
+        "flags": 0,
+        "fd_va": 4331222568,
+        "field_va": 4330787168
+      }
+    ],
+    "redeeming_web_purchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331222568,
+        "field_va": 4330787200
+      }
+    ],
+    "redeemed_web_purchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331222568,
+        "field_va": 4330787232
+      }
+    ],
+    "autoSyncPurchases": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331223776,
+        "field_va": 4330788064
+      }
+    ],
+    "customEntitlementComputation": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331223776,
+        "field_va": 4330788096
+      }
+    ],
+    "useExternalPurchaseCustomLinks": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331224952,
+        "field_va": 4330789008
+      },
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331273984,
+        "field_va": 4330816048
+      }
+    ],
+    "enableExternalPurchasesInSimulator": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331224952,
+        "field_va": 4330789040
+      },
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331273984,
+        "field_va": 4330816080
+      }
+    ],
+    "redeemWebPurchaseAPI": [
+      {
+        "mangledType": "\u000295",
+        "flags": 0,
+        "fd_va": 4331225536,
+        "field_va": 4330789600
+      }
+    ],
+    "externalPurchaseTokenAPI": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331225536,
+        "field_va": 4330789632
+      },
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331275064,
+        "field_va": 4330816880
+      }
+    ],
+    "payloadUnavailable": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331227032,
+        "field_va": 4330790656
+      }
+    ],
+    "isPurchaseAllowedByRestoreBehaviorCallbacksCache": [
+      {
+        "mangledType": "\u0002ݸ5",
+        "flags": 0,
+        "fd_va": 4331227176,
+        "field_va": 4330790800
+      }
+    ],
+    "externalPurchaseTokenCallbacksCache": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331227516,
+        "field_va": 4330791120
+      }
+    ],
+    "purchaseRedemptionErrorInfo": [
+      {
+        "mangledType": "\u0001=\u001aSg",
+        "flags": 2,
+        "fd_va": 4331227948,
+        "field_va": 4330791520
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331228080,
+        "field_va": 4330791520
+      }
+    ],
+    "productEntitlementMappingCallbacksCache": [
+      {
+        "mangledType": "\u0002ۯ5",
+        "flags": 0,
+        "fd_va": 4331230608,
+        "field_va": 4330793936
+      }
+    ],
+    "purchaseType": [
+      {
+        "mangledType": "\u0002\r5",
+        "flags": 0,
+        "fd_va": 4331232260,
+        "field_va": 4330795165
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331232312,
+        "field_va": 4330795165
+      }
+    ],
+    "paywall": [
+      {
+        "mangledType": "\u0001w\u001eSg",
+        "flags": 0,
+        "fd_va": 4331232416,
+        "field_va": 4330795397
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331232644,
+        "field_va": 4330795397
+      },
+      {
+        "mangledType": "\u0001\u001dSg",
+        "flags": 0,
+        "fd_va": 4331233380,
+        "field_va": 4330796197
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331233824,
+        "field_va": 4330796197
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243308,
+        "field_va": 4330801672
+      }
+    ],
+    "externalPurchaseTokenID": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331232416,
+        "field_va": 4330795408
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331232644,
+        "field_va": 4330795408
+      }
+    ],
+    "paywallID": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331232580,
+        "field_va": 4330795483
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331232832,
+        "field_va": 4330795483
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331233648,
+        "field_va": 4330796456
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331234104,
+        "field_va": 4330796456
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331266500,
+        "field_va": 4330810307
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267260,
+        "field_va": 4330810307
+      }
+    ],
+    "purchaseCompletedBy": [
+      {
+        "mangledType": "\u0002\t5",
+        "flags": 0,
+        "fd_va": 4331233380,
+        "field_va": 4330796224
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331233824,
+        "field_va": 4330796224
+      }
+    ],
+    "payloadVersion": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331233824,
+        "field_va": 4330796569
+      }
+    ],
+    "payloadRange": [
+      {
+        "mangledType": "SnySiG",
+        "flags": 0,
+        "fd_va": 4331235328,
+        "field_va": 4330797102
+      }
+    ],
+    "redeemWebPurchaseResponseCallbacksCache": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331235788,
+        "field_va": 4330797536
+      }
+    ],
+    "_entitlements": [
+      {
+        "mangledType": "\u0002\u000f5",
+        "flags": 2,
+        "fd_va": 4331240512,
+        "field_va": 4330800338
+      }
+    ],
+    "productPlanIdentifier": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331240636,
+        "field_va": 4330800512
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241380,
+        "field_va": 4330800512
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331250048,
+        "field_va": 4330805472
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331274640,
+        "field_va": 4330816592
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331282584,
+        "field_va": 4330825408
+      }
+    ],
+    "entitlements": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331241256,
+        "field_va": 4330800865
+      },
+      {
+        "mangledType": "SaySSG",
+        "flags": 2,
+        "fd_va": 4331243916,
+        "field_va": 4330801880
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243968,
+        "field_va": 4330801880
+      }
+    ],
+    "isPurchaseAllowedByRestoreBehavior": [
+      {
+        "mangledType": "Sb",
+        "flags": 0,
+        "fd_va": 4331242856,
+        "field_va": 4330801296
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331242884,
+        "field_va": 4330801296
+      }
+    ],
+    "_paywall": [
+      {
+        "mangledType": "\u0002s5",
+        "flags": 2,
+        "fd_va": 4331242988,
+        "field_va": 4330801434
+      }
+    ],
+    "paywallComponents": [
+      {
+        "mangledType": "\u000215",
+        "flags": 2,
+        "fd_va": 4331242988,
+        "field_va": 4330801456
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243308,
+        "field_va": 4330801456
+      }
+    ],
+    "hasPaywallComponents": [
+      {
+        "mangledType": "Sb",
+        "flags": 2,
+        "fd_va": 4331242988,
+        "field_va": 4330801488
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243308,
+        "field_va": 4330801488
+      }
+    ],
+    "platformProductPlanIdentifier": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331243100,
+        "field_va": 4330801568
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243244,
+        "field_va": 4330801568
+      }
+    ],
+    "basePlanId": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331243916,
+        "field_va": 4330801869
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331243968,
+        "field_va": 4330801869
+      }
+    ],
+    "_trial": [
+      {
+        "mangledType": "\u000275",
+        "flags": 2,
+        "fd_va": 4331245944,
+        "field_va": 4330802813
+      }
+    ],
+    "defaultPurchaseOptionId": [
+      {
+        "mangledType": "SSSg",
+        "flags": 0,
+        "fd_va": 4331246008,
+        "field_va": 4330802880
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331246096,
+        "field_va": 4330802880
+      }
+    ],
+    "purchaseOptions": [
+      {
+        "mangledType": "SDySS\u0001|\u001eG",
+        "flags": 0,
+        "fd_va": 4331246008,
+        "field_va": 4330802904
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331246096,
+        "field_va": 4330802904
+      }
+    ],
+    "trial": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331246184,
+        "field_va": 4330802935
+      }
+    ],
+    "externalPurchases": [
+      {
+        "mangledType": "\u0001\u001c",
+        "flags": 0,
+        "fd_va": 4331248128,
+        "field_va": 4330804016
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331248348,
+        "field_va": 4330804016
+      }
+    ],
+    "purchasedProductsFetcher": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331249684,
+        "field_va": 4330805120
+      }
+    ],
+    "productEntitlementMappingFetcher": [
+      {
+        "mangledType": "\u0002S5",
+        "flags": 0,
+        "fd_va": 4331249684,
+        "field_va": 4330805152
+      }
+    ],
+    "entitlementsByProduct": [
+      {
+        "mangledType": "SDySSSaySSGG",
+        "flags": 2,
+        "fd_va": 4331249880,
+        "field_va": 4330805328
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331249908,
+        "field_va": 4330805328
+      }
+    ],
+    "foundConsumablePurchase": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331250020,
+        "field_va": 4330805408
+      }
+    ],
+    "purchaseButton": [
+      {
+        "mangledType": "\u0002cv5",
+        "flags": 0,
+        "fd_va": 4331251304,
+        "field_va": 4330806212
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331251536,
+        "field_va": 4330806212
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267772,
+        "field_va": 4330811334
+      }
+    ],
+    "payloadReference": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331254780,
+        "field_va": 4330807088
+      }
+    ],
+    "webPaywallLink": [
+      {
+        "mangledType": "SS6urlLid_\u0001\u001d6methodt",
+        "flags": 0,
+        "fd_va": 4331255084,
+        "field_va": 4330807376
+      }
+    ],
+    "paywallId": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331265692,
+        "field_va": 4330809843
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331265844,
+        "field_va": 4330809843
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331266076,
+        "field_va": 4330810097
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331266376,
+        "field_va": 4330810097
+      },
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331266984,
+        "field_va": 4330811106
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267172,
+        "field_va": 4330811106
+      }
+    ],
+    "paywallRevision": [
+      {
+        "mangledType": "Si",
+        "flags": 2,
+        "fd_va": 4331266500,
+        "field_va": 4330810338
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267260,
+        "field_va": 4330810338
+      },
+      {
+        "mangledType": "Si",
+        "flags": 2,
+        "fd_va": 4331268024,
+        "field_va": 4330811507
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331268580,
+        "field_va": 4330811507
+      }
+    ],
+    "purchaseInitiated": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267072,
+        "field_va": 4330811184
+      },
+      {
+        "mangledType": "\u0002c5",
+        "flags": 0,
+        "fd_va": 4331267884,
+        "field_va": 4330811392
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331269400,
+        "field_va": 4330811392
+      }
+    ],
+    "purchaseError": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331267072,
+        "field_va": 4330811202
+      },
+      {
+        "mangledType": "\u0002c5",
+        "flags": 0,
+        "fd_va": 4331267884,
+        "field_va": 4330811410
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331269400,
+        "field_va": 4330811410
+      }
+    ],
+    "paywallIdentifier": [
+      {
+        "mangledType": "SSSg",
+        "flags": 2,
+        "fd_va": 4331268024,
+        "field_va": 4330811456
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331268580,
+        "field_va": 4330811456
+      }
+    ],
+    "hasStartedPaywallAssetPrewarming": [
+      {
+        "mangledType": "Sb",
+        "flags": 2,
+        "fd_va": 4331270472,
+        "field_va": 4330812944
+      }
+    ],
+    "__displayRestorePurchases": [
+      {
+        "mangledType": "\u00025",
+        "flags": 2,
+        "fd_va": 4331271364,
+        "field_va": 4330813872
+      }
+    ],
+    "_displayRestorePurchases": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331272496,
+        "field_va": 4330814560
+      }
+    ],
+    "entitlementVerificationMode": [
+      {
+        "mangledType": "\u0001s\u001f",
+        "flags": 0,
+        "fd_va": 4331273984,
+        "field_va": 4330815856
+      }
+    ],
+    "purchasedProducts": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331274536,
+        "field_va": 4330816304
+      }
+    ],
+    "paymentsNotAuthorized": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331274904,
+        "field_va": 4330816784
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331275216,
+        "field_va": 4330817056
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331275532,
+        "field_va": 4330817456
+      }
+    ],
+    "paymentAuthorizationProvider": [
+      {
+        "mangledType": "\u0002YJ5",
+        "flags": 0,
+        "fd_va": 4331275440,
+        "field_va": 4330817280
+      },
+      {
+        "mangledType": "\u0002YJ5",
+        "flags": 0,
+        "fd_va": 4331289684,
+        "field_va": 4330831552
+      }
+    ],
+    "externalPurchaseManager": [
+      {
+        "mangledType": "\u0001\u001f",
+        "flags": 0,
+        "fd_va": 4331275468,
+        "field_va": 4330817312
+      }
+    ],
+    "alreadyPurchased": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331275532,
+        "field_va": 4330817520
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331275656,
+        "field_va": 4330817584
+      }
+    ],
+    "billingPlanType": [
+      {
+        "mangledType": "\u0002\u0001@5",
+        "flags": 0,
+        "fd_va": 4331275988,
+        "field_va": 4330817996
+      },
+      {
+        "mangledType": "\u0002)05",
+        "flags": 0,
+        "fd_va": 4331283836,
+        "field_va": 4330826270
+      }
+    ],
+    "paymentMode": [
+      {
+        "mangledType": "\u0002@5",
+        "flags": 0,
+        "fd_va": 4331277620,
+        "field_va": 4330819618
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331277768,
+        "field_va": 4330819618
+      },
+      {
+        "mangledType": "\u0002>5",
+        "flags": 0,
+        "fd_va": 4331278992,
+        "field_va": 4330820853
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331279104,
+        "field_va": 4330820853
+      },
+      {
+        "mangledType": "\u0002>5",
+        "flags": 0,
+        "fd_va": 4331284512,
+        "field_va": 4330826649
+      },
+      {
+        "mangledType": "\u0002>5",
+        "flags": 0,
+        "fd_va": 4331284840,
+        "field_va": 4330827081
+      },
+      {
+        "mangledType": "\u0002>5",
+        "flags": 2,
+        "fd_va": 4331285292,
+        "field_va": 4330827541
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331285420,
+        "field_va": 4330827541
+      },
+      {
+        "mangledType": "\u0002>5",
+        "flags": 2,
+        "fd_va": 4331285916,
+        "field_va": 4330828197
+      }
+    ],
+    "purchasedTransactionDataWrapper": [
+      {
+        "mangledType": "\u0001%\"",
+        "flags": 0,
+        "fd_va": 4331278224,
+        "field_va": 4330820224
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331278460,
+        "field_va": 4330820224
+      }
+    ],
+    "originalPurchasesAreCompletedBy": [
+      {
+        "mangledType": "\u0002I5",
+        "flags": 0,
+        "fd_va": 4331278224,
+        "field_va": 4330820288
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331278460,
+        "field_va": 4330820288
+      }
+    ],
+    "presentedPaywall": [
+      {
+        "mangledType": "\u000295",
+        "flags": 0,
+        "fd_va": 4331278312,
+        "field_va": 4330820336
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331278844,
+        "field_va": 4330820336
+      },
+      {
+        "mangledType": "\u000295",
+        "flags": 2,
+        "fd_va": 4331280996,
+        "field_va": 4330823808
+      }
+    ],
+    "paymentModeRawValue": [
+      {
+        "mangledType": "SiSg",
+        "flags": 0,
+        "fd_va": 4331278548,
+        "field_va": 4330820640
+      },
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331278696,
+        "field_va": 4330820640
+      }
+    ],
+    "cachedPurchaseContextByProductID": [
+      {
+        "mangledType": "\u0002<5",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330822368
+      }
+    ],
+    "purchaseCompleteCallbacksByProductID": [
+      {
+        "mangledType": "\u0002<5",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330822416
+      }
+    ],
+    "inFlightPurchasesByProductID": [
+      {
+        "mangledType": "\u00023<5",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330822464
+      }
+    ],
+    "paymentQueueWrapper": [
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330822560
+      },
+      {
+        "mangledType": "\u00025",
+        "flags": 0,
+        "fd_va": 4331281100,
+        "field_va": 4330823968
+      }
+    ],
+    "simulatedStorePurchaseHandler": [
+      {
+        "mangledType": "\u000285",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330822592
+      }
+    ],
+    "webPurchaseRedemptionHelper": [
+      {
+        "mangledType": "\u0002y85",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330823056
+      }
+    ],
+    "storeKit2ProductPurchaser": [
+      {
+        "mangledType": "\u0002\t85",
+        "flags": 0,
+        "fd_va": 4331280168,
+        "field_va": 4330823168
+      }
+    ],
+    "_storeKit2PurchaseIntentListener": [
+      {
+        "mangledType": "ypSg",
+        "flags": 2,
+        "fd_va": 4331280168,
+        "field_va": 4330823264
+      }
+    ],
+    "_storeKit2ObserverModePurchaseDetector": [
+      {
+        "mangledType": "ypSg",
+        "flags": 2,
+        "fd_va": 4331280168,
+        "field_va": 4330823408
+      }
+    ],
+    "paywallEvent": [
+      {
+        "mangledType": "\u000295",
+        "flags": 0,
+        "fd_va": 4331280652,
+        "field_va": 4330823463
+      },
+      {
+        "mangledType": "\u000295",
+        "flags": 0,
+        "fd_va": 4331280704,
+        "field_va": 4330823463
+      }
+    ],
+    "purchaseUI": [
+      {
+        "mangledType": "\u0002]/5",
+        "flags": 0,
+        "fd_va": 4331281540,
+        "field_va": 4330824325
+      }
+    ],
+    "currentPurchaseTask": [
+      {
+        "mangledType": "ScTy\u0001\u0016\u00025",
+        "flags": 2,
+        "fd_va": 4331281540,
+        "field_va": 4330824352
+      }
+    ],
+    "purchaseIntent": [
+      {
+        "mangledType": "\u0001\u0017_pSg",
+        "flags": 0,
+        "fd_va": 4331283024,
+        "field_va": 4330825738
+      }
+    ],
+    "purchased": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331283648,
+        "field_va": 4330826192
+      }
+    ],
+    "paywallCache": [
+      {
+        "mangledType": "\u0002>5",
+        "flags": 0,
+        "fd_va": 4331286500,
+        "field_va": 4330828776
+      }
+    ],
+    "missingSignedPayload": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331288176,
+        "field_va": 4330829968
+      }
+    ],
+    "invalidResponsePayload": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331288176,
+        "field_va": 4330830096
+      }
+    ],
+    "payloadSignatureMismatch": [
+      {
+        "mangledType": "",
+        "flags": 0,
+        "fd_va": 4331288176,
+        "field_va": 4330830160
+      }
+    ],
+    "canMakePayments": [
+      {
+        "mangledType": "Sbyc",
+        "flags": 2,
+        "fd_va": 4331289552,
+        "field_va": 4330831364
+      }
+    ]
+  },
+  "candidate_patches": [],
+  "selector_refs": {}
+}

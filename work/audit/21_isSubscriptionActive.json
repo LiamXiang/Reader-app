@@ -1,0 +1,95 @@
+{
+  "ivars": [
+    {
+      "name": "uuid",
+      "type": "",
+      "offset": 16,
+      "align": 3,
+      "size": 16,
+      "off_ptr": "0x101e96048"
+    },
+    {
+      "name": "revenuecatUserId",
+      "type": "",
+      "offset": 32,
+      "align": 3,
+      "size": 16,
+      "off_ptr": "0x101e96050"
+    },
+    {
+      "name": "productId",
+      "type": "",
+      "offset": 48,
+      "align": 3,
+      "size": 16,
+      "off_ptr": "0x101e96058"
+    },
+    {
+      "name": "latestPurchaseDate",
+      "type": "",
+      "offset": 1818391919,
+      "align": 0,
+      "size": 0,
+      "off_ptr": "0x102877670"
+    },
+    {
+      "name": "expiredDate",
+      "type": "",
+      "offset": 1094999903,
+      "align": 3,
+      "size": 16,
+      "off_ptr": "0x102877678"
+    },
+    {
+      "name": "isSubscription",
+      "type": "",
+      "offset": 1414745679,
+      "align": 0,
+      "size": 1,
+      "off_ptr": "0x102877680"
+    },
+    {
+      "name": "isTrial",
+      "type": "",
+      "offset": 38924744,
+      "align": 0,
+      "size": 1,
+      "off_ptr": "0x102877688"
+    },
+    {
+      "name": "isSubscriptionActive",
+      "type": "",
+      "offset": 48,
+      "align": 0,
+      "size": 1,
+      "off_ptr": "0x102877690"
+    },
+    {
+      "name": "noNetWorkCount",
+      "type": "",
+      "offset": 38924744,
+      "align": 3,
+      "size": 8,
+      "off_ptr": "0x102877698"
+    },
+    {
+      "name": "illegalAccount",
+      "type": "",
+      "offset": 0,
+      "align": 3,
+      "size": 40,
+      "off_ptr": "0x1028776a0"
+    }
+  ],
+  "offset": 48,
+  "getters": [
+    "0x10081c784"
+  ],
+  "callers": {
+    "0x10081c784": [
+      "0x101aff93c",
+      "0x101b00124",
+      "0x101b00184"
+    ]
+  }
+}

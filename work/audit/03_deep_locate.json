@@ -1,0 +1,24 @@
+{
+  "app_symbols_defined": 0,
+  "paid_symbol_hits": [],
+  "reflstr_targets": {
+    "planName": "0x1021dd87c",
+    "isVip": "0x1021f335c",
+    "planType": "0x1021dd885",
+    "diyPlanType": "0x1021dd88e"
+  },
+  "key_product_ids": {
+    " s2.1-pro-free": "0x101dce23e",
+    "emoji_yellow_vip_28x32_": "0x101dd8c40",
+    "reader.lifetime.pro": "0x101dd8c60",
+    "reader.lifetimeFamily.pro": "0x101dd8c80",
+    "com.reader.autoRenewableYearly": "0x101dde570",
+    "com.reader.book.coreDataStack.debounceNotification": "0x101dec630",
+    "/v1.0/user/getVipInfo": "0x101dfb9b0",
+    "/business/v1.0/vip/feature/list": "0x101dfbb10",
+    "/business/v1.0/vip/feature/trial": "0x101dfbb30",
+    "Your active lifetime subscription": "0x101e28db0",
+    "you_have_lifetime": "0x101e29840",
+    "badge_lifetime": "0x101e29eb6"
+  }
+}

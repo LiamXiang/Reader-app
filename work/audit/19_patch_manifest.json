@@ -1,0 +1,110 @@
+{
+  "binary": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Reader",
+  "original_sha256": "47bfd0c910e0fa059ffe3aa89089000e90f67a593cf6c9276af00726a334345e",
+  "patched_sha256": "18f016392cd852cb26c184d6e6e7dcef416958a0c882ffdb5d937a4a1e5b41d8",
+  "original_size": 44510944,
+  "patched_size": 44510944,
+  "patch_instruction": "mov w0, #1 ; ret  (0x52800020 / 0xD65F03C0)",
+  "patches": [
+    {
+      "id": "RC-01",
+      "class": "RCEntitlementInfo",
+      "selector": "isActive",
+      "vm": 4320430376,
+      "why": "RevenueCat 权益激活判定主入口（尾调用 isActiveInAnyEnvironment）",
+      "layer": "RevenueCat 权益层",
+      "off": 25463080,
+      "before": "dafaff17fef4ff17",
+      "before_insn": [
+        "0x17fffada",
+        "0x17fff4fe"
+      ],
+      "after": "20008052c0035fd6",
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "RC-02",
+      "class": "RCEntitlementInfo",
+      "selector": "isActiveInAnyEnvironment",
+      "vm": 4320425104,
+      "why": "权益在任意环境(生产/沙盒)是否有效——真实计算体",
+      "layer": "RevenueCat 权益层",
+      "off": 25457808,
+      "before": "f44fbea9fd7b01a9",
+      "before_insn": [
+        "0xa9be4ff4",
+        "0xa9017bfd"
+      ],
+      "after": "20008052c0035fd6",
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "RC-03",
+      "class": "RCEntitlementInfo",
+      "selector": "isActiveInCurrentEnvironment",
+      "vm": 4320424916,
+      "why": "当前环境权益有效性",
+      "layer": "RevenueCat 权益层",
+      "off": 25457620,
+      "before": "f44fbea9fd7b01a9",
+      "before_insn": [
+        "0xa9be4ff4",
+        "0xa9017bfd"
+      ],
+      "after": "20008052c0035fd6",
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "RC-04",
+      "class": "RCSubscriptionInfo",
+      "selector": "isActive",
+      "vm": 4318362404,
+      "why": "订阅信息有效性判定",
+      "layer": "RevenueCat 权益层",
+      "off": 23395108,
+      "before": "f44fbea9fd7b01a9",
+      "before_insn": [
+        "0xa9be4ff4",
+        "0xa9017bfd"
+      ],
+      "after": "20008052c0035fd6",
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "status": "OK"
+    },
+    {
+      "id": "RC-05",
+      "class": "RCSubscriptionInfo",
+      "selector": "willRenew",
+      "vm": 4318362448,
+      "why": "自动续订状态判定（影响订阅管理展示）",
+      "layer": "RevenueCat 权益层",
+      "off": 23395152,
+      "before": "f44fbea9fd7b01a9",
+      "before_insn": [
+        "0xa9be4ff4",
+        "0xa9017bfd"
+      ],
+      "after": "20008052c0035fd6",
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "status": "OK"
+    }
+  ]
+}
