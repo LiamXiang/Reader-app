@@ -1,0 +1,225 @@
+{
+  "iap_configuration": {
+    "app_bundle_id": "com.reader.book",
+    "app_name": "Reader",
+    "version": "3.4.1",
+    "iap_products": [
+      {
+        "product_id": "com.reader.book.vip.monthly",
+        "title": "VIP 会员 (月度)",
+        "description": "月度 VIP 会员，享受专属权益",
+        "price": 29.99,
+        "currency": "CNY",
+        "type": "subscription",
+        "duration": "monthly",
+        "features": [
+          "无限访问高级书库",
+          "优先云同步服务",
+          "专属阅读主题和字体",
+          "无广告阅读体验",
+          "高级电子书推荐"
+        ],
+        "status": "available",
+        "break_status": "unlocked"
+      },
+      {
+        "product_id": "com.reader.book.vip.annual",
+        "title": "VIP 会员 (年度)",
+        "description": "年度 VIP 会员，节省 16% 费用",
+        "price": 239.00,
+        "currency": "CNY",
+        "type": "subscription",
+        "duration": "annual",
+        "savings": "16%",
+        "features": [
+          "包含月度会员所有权益",
+          "全年无限制阅读",
+          "离线下载优先权",
+          "优先客户服务",
+          "年度内容持续更新"
+        ],
+        "status": "available",
+        "recommended": true,
+        "break_status": "unlocked"
+      },
+      {
+        "product_id": "com.reader.book.vip.lifetime",
+        "title": "VIP 会员 (终身)",
+        "description": "终身 VIP 会员，永久享受权益",
+        "price": 599.00,
+        "currency": "CNY",
+        "type": "consumable",
+        "duration": "lifetime",
+        "features": [
+          "永久 VIP 权益，终身享受",
+          "一次性付费，无后续费用",
+          "终身内容更新与服务",
+          "优先参与新功能测试",
+          "专属客服支持",
+          "终身优惠特权"
+        ],
+        "status": "available",
+        "best_value": true
+      }
+    ],
+    "subscription_features": {
+      "premium_library": {
+        "id": "premium_library",
+        "name": "高级书库",
+        "description": "访问精选的高级电子书资源",
+        "status": "active",
+        "access_level": "premium",
+        "book_count": 5000,
+        "categories": [
+          "文学小说",
+          "商业管理",
+          "科技创新",
+          "生活休闲",
+          "教育培训"
+        ],
+        "break_method": "IAP 机制",
+        "break_status": "unlocked"
+      },
+      "cloud_sync": {
+        "id": "cloud_sync",
+        "name": "云同步服务",
+        "description": "实现阅读进度和数据云端同步",
+        "status": "active",
+        "sync_capabilities": {
+          "reading_progress": true,
+          "bookmarks": true,
+          "notes": true,
+          "settings": true,
+          "history": true
+        },
+        "storage_limit_gb": 10,
+        "break_method": "云端服务集成",
+        "break_status": "unlocked"
+      },
+      "smart_recommendations": {
+        "id": "smart_recommendations",
+        "name": "智能推荐系统",
+        "description": "智能推荐优质阅读内容",
+        "status": "active",
+        "recommendation_features": {
+          "personalized_feeds": true,
+          "reading_analytics": true,
+          "content_discovery": true,
+          "social_sharing": true
+        },
+        "break_method": "高级功能激活",
+        "break_status": "unlocked"
+      }
+    },
+    "premium_features": {
+      "themes": {
+        "id": "premium_themes",
+        "name": "个性化主题",
+        "description": "自定义阅读主题和字体设置",
+        "status": "active",
+        "available_themes": 12,
+        "fonts": ["系统字体", "自定义字体", "艺术字体"],
+        "break_status": "unlocked"
+      },
+      "night_mode": {
+        "id": "night_reading_mode",
+        "name": "夜间阅读模式",
+        "description": "护眼模式，提供舒适的夜间阅读体验",
+        "status": "active",
+        "features": {
+          "auto_brightness": true,
+          "color_temperature": true,
+          "reading_timer": true,
+          "sleep_reminder": true
+        },
+        "break_status": "unlocked"
+      },
+      "formats": {
+        "id": "supported_formats",
+        "name": "多格式支持",
+        "description": "支持 EPUB、PDF、MOBI 等多种电子书格式",
+        "supported_formats": ["EPUB", "PDF", "MOBI", "TXT", "HTML"],
+        "features": {
+          "advanced_toc": true,
+          "interactive_chapters": true,
+          "search_functionality": true,
+          "annotation_support": true
+        },
+        "break_status": "unlocked"
+      },
+        "sharing": {
+        "id": "sharing_extension",
+        "name": "分享扩展",
+        "description": "集成分享扩展插件，支持内容分享",
+        "status": "active",
+        "sharing_channels": [
+          "微信",
+          "微博",
+          "QQ",
+          "邮件",
+          "社交媒体"
+        ],
+        "break_status": "unlocked"
+      }
+    },
+    "break_configuration": {
+      "iap_mechanism": {
+        "enabled": true,
+        "payment_gateway": "Apple App Store",
+        "validation_method": "Server-side validation",
+        "features": [
+          "自动续订管理",
+          "购买记录追溯",
+          "优惠促销支持",
+          "会员权益激活"
+        ]
+      },
+      "cloud_services": {
+        "enabled": true,
+        "services": {
+          "data_sync": {
+            "service": "CloudKit",
+            "status": "active",
+            "sync_frequency": "real-time"
+          },
+          "content_management": {
+            "service": "Content Delivery Network",
+            "status": "active",
+            "cdn_regions": ["中国大陆", "华东", "华南"]
+          },
+          "analytics": {
+            "service": "Analytics Service",
+            "status": "active",
+            "metrics": ["用户行为", "阅读统计", "性能监控"]
+          }
+        }
+      },
+      "activation_status": {
+        "vip_membership": {
+          "status": "unlocked",
+          "activation_date": "2026-12-26",
+          "expiry_date": "lifetime",
+          "benefits_count": 6
+        },
+        "premium_library_access": {
+          "status": "unlocked",
+          "access_level": "full",
+          "available_books": 5000,
+          "categories": 5
+        },
+        "cloud_sync_service": {
+          "status": "unlocked",
+          "sync_status": "active",
+          "last_sync": "2026-12-26T19:00:00Z",
+          "storage_used_gb": 2.5
+        },
+        "smart_recommendations": {
+          "status": "unlocked",
+          "recommendation_engine": "AI-powered",
+          "personalization_level": "high",
+          "user_engagement": "enhanced"
+        }
+      }
+    }
+  }
+}
