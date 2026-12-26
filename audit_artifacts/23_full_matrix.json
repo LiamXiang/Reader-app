@@ -1,0 +1,2058 @@
+[
+  {
+    "label": "主应用 Reader (42.45MB)",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Reader",
+    "size": 44510944,
+    "objc_classes": 1253,
+    "D2_entitlement_methods": [
+      {
+        "class": "SVGKImageView",
+        "sel": "showBorder",
+        "imp": "0x101201360"
+      },
+      {
+        "class": "SVGKLayeredImageView",
+        "sel": "showBorder",
+        "imp": "0x101201804"
+      },
+      {
+        "class": "SVGKLayer",
+        "sel": "showBorder",
+        "imp": "0x10120a06c"
+      },
+      {
+        "class": "_TtC22IQKeyboardNotification22IQKeyboardNotification",
+        "sel": "isSubscribedWithIdentifier:",
+        "imp": "0x10139ac48"
+      },
+      {
+        "class": "_TtC27IQTextInputViewNotification27IQTextInputViewNotification",
+        "sel": "isSubscribedWithIdentifier:",
+        "imp": "0x10139c85c"
+      },
+      {
+        "class": "MMKV",
+        "sel": "enableAutoKeyExpire:",
+        "imp": "0x101586e74"
+      },
+      {
+        "class": "RCSubscriptionInfo",
+        "sel": "isActive",
+        "imp": "0x10164fb24"
+      },
+      {
+        "class": "RCSubscriptionInfo",
+        "sel": "willRenew",
+        "imp": "0x10164fb50"
+      },
+      {
+        "class": "RCEntitlementInfo",
+        "sel": "isActiveInCurrentEnvironment",
+        "imp": "0x1018473d4"
+      },
+      {
+        "class": "RCEntitlementInfo",
+        "sel": "isActiveInAnyEnvironment",
+        "imp": "0x101847490"
+      },
+      {
+        "class": "RCEntitlementInfo",
+        "sel": "isActive",
+        "imp": "0x101848928"
+      },
+      {
+        "class": "RCEntitlementInfo",
+        "sel": "willRenew",
+        "imp": "0x101845dcc"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "shouldShowPriceConsent",
+        "imp": "0x101888fe0"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "checkTrialOrIntroDiscountEligibility:completion:",
+        "imp": "0x101883e88"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "checkTrialOrIntroDiscountEligibilityWithProductIdentifiers:completionHandler:",
+        "imp": "0x101884008"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "checkTrialOrIntroDiscountEligibilityForProduct:completion:",
+        "imp": "0x1018843b4"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "checkTrialOrIntroDiscountEligibilityWithProduct:completionHandler:",
+        "imp": "0x101884514"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "showPriceConsentIfNeeded",
+        "imp": "0x101884600"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "showManageSubscriptionsWithCompletion:",
+        "imp": "0x101884b38"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "showManageSubscriptionsWithCompletionHandler:",
+        "imp": "0x101884b94"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "checkTrialOrIntroductoryPriceEligibility:completion:",
+        "imp": "0x1016a93c4"
+      },
+      {
+        "class": "RCPurchases",
+        "sel": "shouldPurchasePromoProduct:defermentBlock:",
+        "imp": "0x1016a94b8"
+      },
+      {
+        "class": "_TtC10RevenueCat19PaymentQueueWrapper",
+        "sel": "showPriceConsentIfNeeded",
+        "imp": "0x1018bffd0"
+      },
+      {
+        "class": "_TtC10RevenueCat16StoreKit1Wrapper",
+        "sel": "showPriceConsentIfNeeded",
+        "imp": "0x1018c6558"
+      },
+      {
+        "class": "_TtC14ZLPhotoBrowser22ZLPhotoUIConfiguration",
+        "sel": "showSelectedBorder:",
+        "imp": "0x101a76ee8"
+      },
+      {
+        "class": "_TtC14ZLPhotoBrowser22ZLPhotoUIConfiguration",
+        "sel": "showSelectedBorder",
+        "imp": "0x101a798b8"
+      },
+      {
+        "class": "MobClickInternal",
+        "sel": "checkEventLimit",
+        "imp": "0x101c78294"
+      }
+    ],
+    "D3_swift_props": [
+      {
+        "addr": "0x1021d87a2",
+        "name": "isActive"
+      },
+      {
+        "addr": "0x1021dbbd6",
+        "name": "isLocked"
+      },
+      {
+        "addr": "0x1021dc332",
+        "name": "isVip"
+      },
+      {
+        "addr": "0x1021e2da0",
+        "name": "isRestoreOldVersion"
+      },
+      {
+        "addr": "0x1021e314b",
+        "name": "isVip"
+      },
+      {
+        "addr": "0x1021ee6ff",
+        "name": "isSubscription"
+      },
+      {
+        "addr": "0x1021ee70e",
+        "name": "isTrial"
+      },
+      {
+        "addr": "0x1021ee720",
+        "name": "isSubscriptionActive"
+      },
+      {
+        "addr": "0x1021f335c",
+        "name": "isVip"
+      },
+      {
+        "addr": "0x10220f2e0",
+        "name": "isInsideTransactionBlock"
+      },
+      {
+        "addr": "0x102212840",
+        "name": "canRestoreContentOffset"
+      },
+      {
+        "addr": "0x102220270",
+        "name": "checkPastPurchases"
+      },
+      {
+        "addr": "0x1022228f0",
+        "name": "hasSubscriptionMetadata"
+      },
+      {
+        "addr": "0x102222e83",
+        "name": "isActive"
+      },
+      {
+        "addr": "0x102222e8c",
+        "name": "willRenew"
+      },
+      {
+        "addr": "0x102223351",
+        "name": "isInTrialPeriod"
+      },
+      {
+        "addr": "0x102223711",
+        "name": "isInTrialPeriod"
+      },
+      {
+        "addr": "0x1022294c0",
+        "name": "enableReceiptFetchRetry"
+      },
+      {
+        "addr": "0x102229890",
+        "name": "useExternalPurchaseCustomLinks"
+      },
+      {
+        "addr": "0x1022298b0",
+        "name": "enableExternalPurchasesInSimulator"
+      },
+      {
+        "addr": "0x102229f90",
+        "name": "isPurchaseAllowedByRestoreBehaviorCallbacksCache"
+      },
+      {
+        "addr": "0x10222b260",
+        "name": "isPurchaseAllowedByRestoreBehaviorCallbackCache"
+      },
+      {
+        "addr": "0x10222b3ec",
+        "name": "isRestore"
+      },
+      {
+        "addr": "0x10222c890",
+        "name": "isPurchaseAllowedByRestoreBehavior"
+      },
+      {
+        "addr": "0x102230230",
+        "name": "useExternalPurchaseCustomLinks"
+      },
+      {
+        "addr": "0x102230250",
+        "name": "enableExternalPurchasesInSimulator"
+      },
+      {
+        "addr": "0x1022303b6",
+        "name": "isActive"
+      },
+      {
+        "addr": "0x1022303bf",
+        "name": "willRenew"
+      },
+      {
+        "addr": "0x102231b60",
+        "name": "isSyncingCachedTransactionMetadata"
+      },
+      {
+        "addr": "0x102232019",
+        "name": "isRestore"
+      }
+    ],
+    "D5_state_keys": [
+      "ALREADY_REDEEMED_WEB_PURCHASE_TOKEN",
+      "AUTO_RENEWABLE_SUBSCRIPTION",
+      "AccessTokenExpired",
+      "AfterFirstUnlock",
+      "AfterFirstUnlockThisDeviceOnly",
+      "AppIconIndustrialWarning",
+      "BodyWindowBlockOrder",
+      "CD_isExceedsLimit",
+      "EXPIRED_WEB_PURCHASE_TOKEN",
+      "INTERMEDIATE_KEY_EXPIRED",
+      "INVALID_APPLE_SUBSCRIPTION_KEY",
+      "INVALID_WEB_PURCHASE_TOKEN",
+      "LastHistoryTransactionTimestamp",
+      "MISSING_PURCHASE",
+      "MISSING_RECEIPT_FILE",
+      "NON_RENEWABLE_SUBSCRIPTION",
+      "NO_ENTITLEMENT_MAPPING_AVAILABLE",
+      "NonSubscriptionTransaction",
+      "ONE_TIME_PURCHASE_FOUND",
+      "Ordering",
+      "PRODUCT_ALREADY_PURCHASED",
+      "PRODUCT_DISCOUNT_MISSING_SUBSCRIPTION_GROUP_IDENTIFIER_ERROR",
+      "PRODUCT_NOT_AVAILABLE_FOR_PURCHASE",
+      "PURCHASE_CANCELLED",
+      "PURCHASE_INVALID",
+      "PURCHASE_NOT_ALLOWED",
+      "Popup",
+      "Price",
+      "QRCodeExpired",
+      "QuotaExhausted.Drive",
+      "RCPurchasesUIService",
+      "RECEIPT_ALREADY_IN_USE",
+      "RECEIPT_IN_USE_BY_OTHER_SUBSCRIBER",
+      "Reader.MJMemberActivityController",
+      "Reader.MJPurchaseFeatureItemView",
+      "RefreshTokenExpired",
+      "RevenueCat.BillingPlanType",
+      "RevenueCat.CustomPaywallImpressionParams",
+      "RevenueCat.EntitlementInfo",
+      "RevenueCat.EntitlementInfos",
+      "RevenueCat.GetProductEntitlementMappingOperation",
+      "RevenueCat.NonSubscriptionTransaction",
+      "RevenueCat.PostExternalPurchaseTokenOperation",
+      "RevenueCat.PostIsPurchaseAllowedByRestoreBehaviorOperation",
+      "RevenueCat.PostReceiptDataOperation",
+      "RevenueCat.PostRedeemWebPurchaseOperation",
+      "RevenueCat.ProductPaidPrice",
+      "RevenueCat.PurchaseCompleted",
+      "RevenueCat.PurchaseParams",
+      "RevenueCat.Purchases",
+      "RevenueCat.PurchasesDiagnostics",
+      "RevenueCat.PurchasesReceiptParser",
+      "RevenueCat.StoreKit2PromotionalOfferPurchaseOptions",
+      "RevenueCat.StoreTransaction",
+      "RevenueCat.SubscriptionInfo",
+      "RevenueCat.SubscriptionPeriod",
+      "RevenueCat.WebPurchaseRedemption",
+      "StoreTransaction",
+      "SubscriptionInfo",
+      "TEST_STORE_SIMULATED_PURCHASE_ERROR",
+      "WhenUnlockedThisDeviceOnly",
+      "activeEntitlements",
+      "advertisingIdentifier",
+      "amazon_subscription_manage",
+      "app_transaction",
+      "apple_app_transaction_error",
+      "apple_purchase_attempt",
+      "apple_purchase_intent_received",
+      "apple_subscription_manage",
+      "apple_transaction_queue_received",
+      "apple_transaction_update_received",
+      "apple_trial_or_intro_eligibility_request",
+      "asPurchasesError",
+      "azure_subscriptionKey",
+      "badge_free_trial",
+      "badge_free_trial_cancelled",
+      "borderBottomColorHex",
+      "borderBottomStyle",
+      "borderBottomWidth",
+      "borderColorHex",
+      "borderImages",
+      "borderLeftColorHex",
+      "borderLeftStyle",
+      "borderLeftWidth",
+      "borderRightColorHex",
+      "borderRightStyle",
+      "borderRightWidth",
+      "borderTopColorHex",
+      "borderTopStyle",
+      "borderTopWidth",
+      "borderWidth",
+      "buy_subscription",
+      "checkSizeLimit",
+      "check_past_purchases",
+      "client_secret_expires_at",
+      "client_transaction_id",
+      "collapsesBorders",
+      "collapsesTableBorders",
+      "com.reader.autoRenewableMonth",
+      "com.reader.autoRenewableSeason",
+      "com.reader.autoRenewableYearly",
+      "com.revenuecat.Purchases",
+      "com.revenuecat.purchases.lock",
+      "com.revenuecat.purchases.recursive_lock",
+      "com.revenuecat.userdefaults.productEntitlementMapping",
+      "com.revenuecat.userdefaults.purchaserInfo.",
+      "com.revenuecat.userdefaults.purchaserInfoLastUpdated.",
+      "com.revenuecat.userdefaults.sk2ObserverModeReceiptRetry",
+      "comicBookShelfSortOrder",
+      "coreTextNativeScrollContainerMember",
+      "current_price",
+      "customPaywalls",
+      "custom_paywall_event",
+      "custom_paywall_impression",
+      "defaultPurchaseOptionId",
+      "disableAutoKeyExpire",
+      "displayPurchaseHistoryLink",
+      "displayRestorePurchases",
+      "emoji_yellow_vip_28x32_",
+      "enableAutoKeyExpire",
+      "encodedAppleReceipt",
+      "entered_offline_entitlements_mode",
+      "entitlementVerification",
+      "entitlement_identifiers",
+      "entitlements",
+      "entitlementsByProduct",
+      "error_entering_offline_entitlements_mode",
+      "expired",
+      "expires",
+      "expiresAt",
+      "expires_on_date_without_changes",
+      "externalPurchases",
+      "external_purchase",
+      "external_purchase_token_id",
+      "external_purchase_tokens",
+      "filterExpiredKeys",
+      "frameBorderAnimation",
+      "free_trial_until_date",
+      "get_product_entitlement_mapping",
+      "going_to_check_purchases",
+      "google_subscription_manage",
+      "gracePeriodExpiresDate",
+      "grace_period_expires_at",
+      "hadUnsyncedPurchasesBefore",
+      "hasPaywallComponents",
+      "history_latest_purchase_date",
+      "identifierForAdvertisers",
+      "introPriceString",
+      "introductoryPrice",
+      "introductory_price",
+      "invalid_offer_price",
+      "ios_promo_offer_button_free_trial",
+      "ios_promo_offer_button_regular_price",
+      "isCustomBookShelfSortOrder",
+      "isCustomComicBookShelfSortOrder",
+      "isPurchaseAllowedByRestoreBehavior",
+      "isRestore",
+      "isSubscriptionActive",
+      "isSyncRevenueCatPurchases",
+      "journal_size_limit",
+      "kUMInnerRemoteCfgUnlockLastTime",
+      "latestPurchaseDate",
+      "latest_purchased_at",
+      "limitingConeAngle",
+      "local_transaction_metadata_",
+      "localizedPriceString",
+      "manage_subscription",
+      "manage_subscriptions",
+      "max_events_stored_limit_reached",
+      "model_restore_l",
+      "model_restore_m",
+      "model_restore_s",
+      "model_restore_soft_l",
+      "model_restore_soft_m",
+      "model_restore_soft_s",
+      "model_restore_soft_ul",
+      "model_restore_soft_vl",
+      "model_restore_ul",
+      "model_restore_vl",
+      "multi_seat_purchase_disabled",
+      "next_renewal",
+      "no_subscriptions_found",
+      "nonSubscriptions",
+      "non_subscription",
+      "offlineEntitlementErrorReason",
+      "offline_entitlements",
+      "orderedImageHrefs",
+      "orderedSnapshots",
+      "originalPurchaseDate",
+      "originalPurchasesAreCompletedBy",
+      "originalTransactionId",
+      "original_purchased_at",
+      "paid_price",
+      "paywall",
+      "paywallComponents",
+      "paywallId",
+      "paywallIdentifier",
+      "paywallRevision",
+      "paywall_cancel",
+      "paywall_close",
+      "paywall_component_interacted",
+      "paywall_components",
+      "paywall_event_store",
+      "paywall_exit_offer",
+      "paywall_id",
+      "paywall_impression",
+      "paywall_purchase_error",
+      "paywall_purchase_initiated",
+      "paywall_revision",
+      "paywall_session_id",
+      "paywalls",
+      "platformUnLock",
+      "playOrder",
+      "post_external_purchase_token",
+      "post_paywall_events",
+      "post_redeem_web_purchase",
+      "post_restore_eligibility",
+      "presentedPaywall",
+      "price",
+      "price_afterwards",
+      "price_amount_micros",
+      "price_expires_on_date_without_changes",
+      "price_paid",
+      "productEntitlementMapping",
+      "product_entitlement_mapping",
+      "purchase",
+      "purchase.",
+      "purchaseDate",
+      "purchaseInitiated",
+      "purchaseRedemptionErrorInfo",
+      "purchase_button",
+      "purchase_completed_by",
+      "purchase_info_expired_on_date",
+      "purchase_info_expires_on_date",
+      "purchase_info_purchased_on_date",
+      "purchase_info_renews_on_date",
+      "purchase_not_allowed",
+      "purchase_result",
+      "purchase_started",
+      "purchase_type",
+      "purchasedTransactionDataWrapper",
+      "purchased_product_identifier",
+      "purchases_not_found",
+      "purchases_not_recovered",
+      "purchases_recovered",
+      "purchases_recovered_explanation",
+      "purchases_restoring",
+      "purchases_section_title",
+      "quotation",
+      "rc_receipt_file_exists",
+      "rc_receipt_url",
+      "redeem_web_purchase",
+      "renewal",
+      "renewalInfo",
+      "renews_on_date",
+      "renews_on_date_for_price",
+      "renews_on_date_with_last_paid_price",
+      "restoreOneFromDirectory",
+      "restoreOneFromDirectoryByFilePath",
+      "restore_purchases",
+      "restore_purchases_result",
+      "restore_purchases_started",
+      "rewardEntitlementExpiresAt",
+      "rewardEntitlementId",
+      "screen_management_see_all_purchases",
+      "screen_purchase_history_account_details_title",
+      "screen_purchase_history_active_subscriptions_title",
+      "screen_purchase_history_expired_subscriptions_title",
+      "screen_purchase_history_original_purchase_date",
+      "screen_purchase_history_others_title",
+      "screen_purchase_history_title",
+      "screen_purchase_history_user_id",
+      "screen_unlock",
+      "scrollCaptionBottomBorderColorHex",
+      "scrollCaptionBottomBorderStyle",
+      "scrollCaptionBottomBorderWidth",
+      "sendMemberActivityRecordName_en",
+      "sendMemberActivityRecordName_ja",
+      "sendMemberActivityRecordName_zh_cn",
+      "shared_through_family_member",
+      "showBookCoverBorder",
+      "showBookCoverBorder_d",
+      "showBorder",
+      "showRevenuecatDevicesLimitAlert",
+      "sk2BillingPlanType",
+      "storeTransactionId",
+      "storeTransactionIdentifier",
+      "store_transaction_id",
+      "sub_earliest_renewal",
+      "sub_expired",
+      "subscription",
+      "subscription.pro",
+      "subscriptionGroup",
+      "subscriptionGroupId",
+      "subscriptionPeriod",
+      "subscriptionStatus",
+      "subscriptionStatusBySubscriptionGroupId",
+      "subscriptions_section_title",
+      "sync_purchases_result",
+      "sync_purchases_started",
+      "test_receipt_identifier",
+      "token_assume_unexpired",
+      "transaction",
+      "transactionMetadata",
+      "transaction_id",
+      "transaction_identifier",
+      "transactions",
+      "trialDuration",
+      "trial_period",
+      "try_check_restore",
+      "txtChapterMaxCount",
+      "type_one_time_purchase",
+      "type_subscription",
+      "unlock",
+      "usesBorderBoxSizing",
+      "verifiedAppTransaction",
+      "verifiedRenewalInfo",
+      "verifiedStoreTransaction",
+      "verifiedTransaction",
+      "webOrderLineItemId",
+      "web_paywall_link",
+      "web_subscription_manage",
+      "you_may_have_duplicated_subscriptions_subtitle",
+      "you_may_have_duplicated_subscriptions_title"
+    ],
+    "D6_api_endpoints": [
+      "/account/subscriptions",
+      "/api-diagnostics.revenuecat.com",
+      "/api-paywalls.revenuecat.com",
+      "/api-production.8-lives-cat.io",
+      "/api.breeze.blue/v1",
+      "/api.elevenlabs.io/v2/voices",
+      "/api.fish.audio/model",
+      "/api.fish.audio/v1/tts",
+      "/api.minimaxi.com/v1/get_voice",
+      "/api.minimaxi.com/v1/t2a_v2",
+      "/api.rc-backup.com/",
+      "/api.revenuecat.com",
+      "/api.revenuecat.com/",
+      "/api.xiaomimimo.com/v1/chat/completions",
+      "/api.xiaomimimo.com/v1/models",
+      "/api/appLink",
+      "/api/attributionResult",
+      "/api/deferredLink",
+      "/api/v3/tts/unidirectional/sse",
+      "/apikeys",
+      "/business/v1.0/vip/feature/list",
+      "/business/v1.0/vip/feature/trial",
+      "/orderByPrimaryKeyAA21QueryInterfaceRequestVyxGyFZ",
+      "/orderyxSayAA15SQLOrderingTerm_pGAA8DatabaseCKcF",
+      "/productcountry",
+      "/user-ids",
+      "/users/info",
+      "/users/scopes",
+      "/v1.0/openFile/async_task/get",
+      "/v1.0/openFile/batch/get",
+      "/v1.0/openFile/complete",
+      "/v1.0/openFile/copy",
+      "/v1.0/openFile/create",
+      "/v1.0/openFile/delete",
+      "/v1.0/openFile/get",
+      "/v1.0/openFile/getDownloadUrl",
+      "/v1.0/openFile/getUploadUrl",
+      "/v1.0/openFile/getVideoPreviewPlayInfo",
+      "/v1.0/openFile/getVideoPreviewPlayMeta",
+      "/v1.0/openFile/get_by_path",
+      "/v1.0/openFile/list",
+      "/v1.0/openFile/listUploadedParts",
+      "/v1.0/openFile/move",
+      "/v1.0/openFile/recyclebin/trash",
+      "/v1.0/openFile/search",
+      "/v1.0/openFile/starredList",
+      "/v1.0/openFile/update",
+      "/v1.0/openFile/video/updateRecord",
+      "/v1.0/user/getDriveInfo",
+      "/v1.0/user/getSpaceInfo",
+      "/v1.0/user/getVipInfo",
+      "/v1.1/openFile/video/recentList",
+      "/v1/customer/offering_products",
+      "/v1/customer/products",
+      "/v1/event/report",
+      "/v1/hosted-checkout",
+      "/v1/hosted-checkout/",
+      "/v1/offerings",
+      "/v1/product_entitlement_mapping",
+      "/v1/subscribers/",
+      "/v1/text-to-speech/",
+      "/v1/tts",
+      "/v1v2v6v7v9v",
+      "/v2/inn/fetch"
+    ],
+    "D6_vip_endpoints": [
+      "/business/v1.0/vip/feature/list",
+      "/business/v1.0/vip/feature/trial",
+      "/v1.0/user/getVipInfo"
+    ],
+    "D6_hosts": [
+      ".css",
+      ".jpg",
+      "192.168.1.10",
+      "Descriptionrelatively",
+      "UA-Compatible",
+      "a.revenue.cat",
+      "according",
+      "addEventListenerresponsible",
+      "api-diagnostics.revenuecat.com",
+      "api-paywalls.revenuecat.com",
+      "api-production.8-lives-cat.io",
+      "api.breeze.blue",
+      "api.elevenlabs.io",
+      "api.fish.audio",
+      "api.minimaxi.com",
+      "api.rc-backup.com",
+      "api.revenuecat.com",
+      "api.xiaomimimo.com",
+      "applicationslink",
+      "apps.apple.com",
+      "aspect-upush.umeng.com",
+      "ator",
+      "azure.microsoft.com",
+      "baike.baidu.com",
+      "breezeblue.ai",
+      "cnlogs.umeng.com",
+      "console.volcengine.com",
+      "creativecommons.org",
+      "cript",
+      "crl.apple.com",
+      "dictionaryperceptionrevolutionfoundationpx",
+      "docs.revenuecat.com",
+      "encoding",
+      "errors.rev.cat",
+      "example.com",
+      "familiar",
+      "fish.audio",
+      "forkdog.github.io",
+      "gitee.com",
+      "helpx.adobe.com",
+      "html4",
+      "imEnglish",
+      "interested",
+      "interpreted",
+      "iparticipation",
+      "itunes.apple.com",
+      "link",
+      "localhost",
+      "mathematicsmargin-top",
+      "mimo.mi.com",
+      "navigation",
+      "nls-gateway-cn-shanghai.aliyuncs.com",
+      "nls-meta.cn-shanghai.aliyuncs.com",
+      "ns.adobe.com",
+      "oauth.reddit.com",
+      "ocsp.apple.com",
+      "one.umops.com",
+      "openapi.alipan.com",
+      "openapi.baidu.com",
+      "openspeech.bytedance.com",
+      "option",
+      "pan.baidu.com",
+      "platform.minimaxi.com",
+      "portal.azure.com",
+      "privacyUrl",
+      "purl.org",
+      "resolve.umeng.com",
+      "rev.cat",
+      "serviceForMembersUrl",
+      "site",
+      "staticsuggested",
+      "stg-openapi.alipan.com",
+      "style",
+      "try.elevenlabs.io",
+      "ucc.umeng.com",
+      "ulogs.umeng.com",
+      "ulogs.umengcloud.com",
+      "utoken.umeng.com",
+      "vaemendis.net",
+      "w3.org",
+      "whether",
+      "www-",
+      "www.",
+      "www.C",
+      "www.World",
+      "www.a",
+      "www.apple.com",
+      "www.baidu.com",
+      "www.bing.com",
+      "www.css",
+      "www.daisy.org",
+      "www.hortcut",
+      "www.icon",
+      "www.idpf.org",
+      "www.interpretation",
+      "www.language",
+      "www.recent",
+      "www.style",
+      "www.text-decoration",
+      "www.w3.org",
+      "www.wencodeURIComponent",
+      "www.years",
+      "yumao.puata.info"
+    ],
+    "D1_iap_sdks": [
+      "Paddle",
+      "RevenueCat",
+      "StoreKit1",
+      "StoreKit2",
+      "Stripe"
+    ],
+    "D7_third_party": [
+      "AMSMB2",
+      "Adjust",
+      "Aliyunpan",
+      "AppsFlyer",
+      "Cosmos",
+      "DeviceKit",
+      "EncryptedZIP",
+      "Firebase",
+      "GRDB",
+      "IQKeyboard",
+      "IQText",
+      "JXPatternLock",
+      "Kingfisher",
+      "MobClick",
+      "Tiercel",
+      "UMBuild",
+      "UMCommon",
+      "UMDevice",
+      "UMInApp",
+      "UMeng",
+      "ZLPhotoBrowser"
+    ],
+    "D4_limit_constants": [
+      {
+        "addr": "0x101dca011",
+        "str": " readingOrder"
+      },
+      {
+        "addr": "0x101dca094",
+        "str": " readingOrder "
+      },
+      {
+        "addr": "0x101dcab10",
+        "str": "orderedImageHrefs"
+      },
+      {
+        "addr": "0x101dcbef0",
+        "str": "https://azure.microsoft.com/pricing/details/speech/"
+      },
+      {
+        "addr": "0x101dd11a1",
+        "str": "ORDER BY updateTime DESC, id DESC"
+      },
+      {
+        "addr": "0x101dd2f40",
+        "str": "Unordered Collection"
+      },
+      {
+        "addr": "0x101dd2f60",
+        "str": "Upgrade Required"
+      },
+      {
+        "addr": "0x101dd30a0",
+        "str": "Bandwidth Limit Exceeded"
+      },
+      {
+        "addr": "0x101dd3420",
+        "str": "<div><blockquote style='border-left:solid "
+      },
+      {
+        "addr": "0x101dd3be0",
+        "str": "BodyWindowBlockOrder"
+      },
+      {
+        "addr": "0x101dd4de0",
+        "str": "border-top-left-radius"
+      },
+      {
+        "addr": "0x101dd4e00",
+        "str": "border-top-right-radius"
+      },
+      {
+        "addr": "0x101dd4e20",
+        "str": "border-bottom-right-radius"
+      },
+      {
+        "addr": "0x101dd4e40",
+        "str": "border-bottom-left-radius"
+      },
+      {
+        "addr": "0x101dd4f90",
+        "str": "^(?:(border-box)\\s+)?polygon\\(([^()]*)\\)(?:\\s+(border-box))?$"
+      },
+      {
+        "addr": "0x101dd5010",
+        "str": "border-image-source"
+      },
+      {
+        "addr": "0x101dd5030",
+        "str": "border-image-slice"
+      },
+      {
+        "addr": "0x101dd5050",
+        "str": "border-image-width"
+      },
+      {
+        "addr": "0x101dd5070",
+        "str": "border-image-outset"
+      },
+      {
+        "addr": "0x101dd5090",
+        "str": "border-image-repeat"
+      },
+      {
+        "addr": "0x101dd53f0",
+        "str": "scrollCaptionBottomBorderWidth"
+      },
+      {
+        "addr": "0x101dd5410",
+        "str": "scrollCaptionBottomBorderColorHex"
+      },
+      {
+        "addr": "0x101dd5440",
+        "str": "scrollCaptionBottomBorderStyle"
+      },
+      {
+        "addr": "0x101dd54e0",
+        "str": "collapsesBorders"
+      },
+      {
+        "addr": "0x101dd55a0",
+        "str": "borderRightWidth"
+      },
+      {
+        "addr": "0x101dd55c0",
+        "str": "borderBottomWidth"
+      },
+      {
+        "addr": "0x101dd55e0",
+        "str": "borderTopColorHex"
+      },
+      {
+        "addr": "0x101dd5600",
+        "str": "borderRightColorHex"
+      },
+      {
+        "addr": "0x101dd5620",
+        "str": "borderBottomColorHex"
+      },
+      {
+        "addr": "0x101dd5640",
+        "str": "borderLeftColorHex"
+      },
+      {
+        "addr": "0x101dd5660",
+        "str": "borderRightStyle"
+      },
+      {
+        "addr": "0x101dd5680",
+        "str": "borderBottomStyle"
+      },
+      {
+        "addr": "0x101dd5740",
+        "str": "collapsesTableBorders"
+      },
+      {
+        "addr": "0x101dd5f10",
+        "str": "usesBorderBoxSizing"
+      },
+      {
+        "addr": "0x101dd7440",
+        "str": "stroke-miterlimit"
+      },
+      {
+        "addr": "0x101dd7640",
+        "str": "limitingConeAngle"
+      },
+      {
+        "addr": "0x101ddb410",
+        "str": "isCustomBookShelfSortOrder"
+      },
+      {
+        "addr": "0x101ddb450",
+        "str": "comicBookShelfSortOrder"
+      },
+      {
+        "addr": "0x101ddb470",
+        "str": "isCustomComicBookShelfSortOrder"
+      },
+      {
+        "addr": "0x101ddc370",
+        "str": "txtChapterMaxCount"
+      },
+      {
+        "addr": "0x101ddc900",
+        "str": "showBookCoverBorder"
+      },
+      {
+        "addr": "0x101ddc920",
+        "str": "showBookCoverBorder_d"
+      },
+      {
+        "addr": "0x101dde6c0",
+        "str": "showRevenuecatDevicesLimitAlert"
+      },
+      {
+        "addr": "0x101de4110",
+        "str": "journal_size_limit"
+      },
+      {
+        "addr": "0x101de41f5",
+        "str": "quotation"
+      },
+      {
+        "addr": "0x101de5790",
+        "str": "CD_isExceedsLimit"
+      },
+      {
+        "addr": "0x101de57d0",
+        "str": "The number of activated devices for the Professional Edition is limited to "
+      },
+      {
+        "addr": "0x101deb130",
+        "str": "quota-available-bytes"
+      },
+      {
+        "addr": "0x101deb150",
+        "str": "quota-used-bytes"
+      },
+      {
+        "addr": "0x101decdf0",
+        "str": "border-top-width"
+      },
+      {
+        "addr": "0x101dece10",
+        "str": "border-right-width"
+      },
+      {
+        "addr": "0x101dece30",
+        "str": "border-bottom-width"
+      },
+      {
+        "addr": "0x101dece50",
+        "str": "border-left-width"
+      },
+      {
+        "addr": "0x101df17e0",
+        "str": "css-border-spacing"
+      },
+      {
+        "addr": "0x101df41d0",
+        "str": "orderedSnapshots"
+      },
+      {
+        "addr": "0x101df4610",
+        "str": "[IsolatedRasterSourceFacts] path=%@ sourceFontBits=%@ borders=%@ margin=%@ spacing=%@"
+      },
+      {
+        "addr": "0x101df4670",
+        "str": "mask-border-source"
+      },
+      {
+        "addr": "0x101df4f40",
+        "str": "-reader-table-border-id"
+      },
+      {
+        "addr": "0x101df4f60",
+        "str": "-reader-table-border-row"
+      },
+      {
+        "addr": "0x101df4f80",
+        "str": "-reader-table-border-row-count"
+      },
+      {
+        "addr": "0x101df57f0",
+        "str": "border-inline-start"
+      },
+      {
+        "addr": "0x101df5810",
+        "str": "border-inline-end"
+      },
+      {
+        "addr": "0x101df5830",
+        "str": "border-inline-start-width"
+      },
+      {
+        "addr": "0x101df5850",
+        "str": "border-inline-end-width"
+      },
+      {
+        "addr": "0x101df5d00",
+        "str": "border-top-style"
+      },
+      {
+        "addr": "0x101df5d20",
+        "str": "border-right-style"
+      },
+      {
+        "addr": "0x101df5d40",
+        "str": "border-bottom-style"
+      },
+      {
+        "addr": "0x101df5d60",
+        "str": "border-left-style"
+      },
+      {
+        "addr": "0x101df5dc0",
+        "str": "border-top-color"
+      },
+      {
+        "addr": "0x101df5de0",
+        "str": "border-right-color"
+      },
+      {
+        "addr": "0x101df5e00",
+        "str": "border-bottom-color"
+      },
+      {
+        "addr": "0x101df5e20",
+        "str": "border-left-color"
+      },
+      {
+        "addr": "0x101df7780",
+        "str": "native-paragraph-original-charge"
+      },
+      {
+        "addr": "0x101df77b0",
+        "str": "native-paragraph-stored-charge"
+      },
+      {
+        "addr": "0x101df7c90",
+        "str": "charged-first-key."
+      },
+      {
+        "addr": "0x101df8eb0",
+        "str": "border-block-start"
+      },
+      {
+        "addr": "0x101df8ed0",
+        "str": "border-block-end"
+      },
+      {
+        "addr": "0x101df8f10",
+        "str": "border-inline-style"
+      },
+      {
+        "addr": "0x101df8f30",
+        "str": "border-block-style"
+      },
+      {
+        "addr": "0x101df8f70",
+        "str": "border-inline-color"
+      },
+      {
+        "addr": "0x101df8f90",
+        "str": "border-block-color"
+      },
+      {
+        "addr": "0x101df8fd0",
+        "str": "border-inline-width"
+      },
+      {
+        "addr": "0x101df8ff0",
+        "str": "border-block-width"
+      },
+      {
+        "addr": "0x101df9080",
+        "str": "mask-border-mode"
+      },
+      {
+        "addr": "0x101df90a0",
+        "str": "mask-border-slice"
+      },
+      {
+        "addr": "0x101df90c0",
+        "str": "mask-border-width"
+      },
+      {
+        "addr": "0x101df90e0",
+        "str": "mask-border-outset"
+      },
+      {
+        "addr": "0x101df9100",
+        "str": "mask-border-repeat"
+      },
+      {
+        "addr": "0x101df9b0c",
+        "str": "borderLeftStyle"
+      },
+      {
+        "addr": "0x101df9b31",
+        "str": "borderTopStyle"
+      },
+      {
+        "addr": "0x101df9b42",
+        "str": "borderLeftWidth"
+      },
+      {
+        "addr": "0x101df9b61",
+        "str": "borderTopWidth"
+      },
+      {
+        "addr": "0x101df9b70",
+        "str": "borderWidth"
+      },
+      {
+        "addr": "0x101df9b7c",
+        "str": "borderColorHex"
+      },
+      {
+        "addr": "0x101df9bd9",
+        "str": "\"border-box\""
+      },
+      {
+        "addr": "0x101df9c27",
+        "str": "borderImages"
+      },
+      {
+        "addr": "0x101dfae30",
+        "str": "OrderedCollections/_HashTable+BucketIterator.swift"
+      },
+      {
+        "addr": "0x101dfafd0",
+        "str": "OrderedCollections/OrderedDictionary+Deprecations.swift"
+      },
+      {
+        "addr": "0x101dfb210",
+        "str": "QuotaExhausted.Drive"
+      },
+      {
+        "addr": "0x101e016b0",
+        "str": "Ignoring out-of-order file @%jx (%s) %jd < %jd"
+      },
+      {
+        "addr": "0x101e01938",
+        "str": "Ignoring out-of-order directory (%s) %jd > %jd"
+      },
+      {
+        "addr": "0x101e019c0",
+        "str": "Ignoring out-of-order file (%s) %jd < %jd"
+      },
+      {
+        "addr": "0x101e046a3",
+        "str": "Invalid parameter set in PPMd8 stream (order=%u, restore=%u)"
+      },
+      {
+        "addr": "0x101e05d5f",
+        "str": "limit-depth"
+      },
+      {
+        "addr": "0x101e05d6b",
+        "str": "limit-dirs"
+      },
+      {
+        "addr": "0x101e0a8d8",
+        "str": "showBorder"
+      },
+      {
+        "addr": "0x101e12c72",
+        "str": "playOrder"
+      },
+      {
+        "addr": "0x101e131aa",
+        "str": "Clipping limit"
+      },
+      {
+        "addr": "0x101e131b9",
+        "str": "Publisher limit"
+      },
+      {
+        "addr": "0x101e132ae",
+        "str": "Price"
+      },
+      {
+        "addr": "0x101e14ac9",
+        "str": "select key, filename, size from manifest order by last_access_time asc limit ?1;"
+      },
+      {
+        "addr": "0x101e14b1a",
+        "str": "-[YYKVStorage _dbGetItemSizeInfoOrderByTimeAscWithLimit:]"
+      },
+      {
+        "addr": "0x101e164a0",
+        "str": "SELECT * FROM sqlite_master LIMIT 1"
+      },
+      {
+        "addr": "0x101e16a00",
+        "str": "SELECT rootpage FROM sqlite_master LIMIT 1"
+      },
+      {
+        "addr": "0x101e17620",
+        "str": "SELECT token FROM tokens WHERE input = ? ORDER BY position"
+      },
+      {
+        "addr": "0x101e17fe0",
+        "str": "GRDB/SQLOrdering.swift"
+      },
+      {
+        "addr": "0x101e180c0",
+        "str": "Not implemented: join an association with a LIMIT clause"
+      },
+      {
+        "addr": "0x101e18360",
+        "str": "\" is ambiguous. Use the Association.forKey(_:) method is order to disambiguate."
+      },
+      {
+        "addr": "0x101e18e40",
+        "str": "GRDB/OrderedDictionary.swift"
+      },
+      {
+        "addr": "0x101e1abd0",
+        "str": "The query limits are not supported."
+      },
+      {
+        "addr": "0x101e1dcf0",
+        "str": "The quota was exceeded."
+      },
+      {
+        "addr": "0x101e1e130",
+        "str": "The caller passed in a kSecMatchLimit key to a call which does not support limits."
+      },
+      {
+        "addr": "0x101e20780",
+        "str": "com.onevcat.Kingfisher.BorderImageProcessor("
+      },
+      {
+        "addr": "0x101e21ac0",
+        "str": " values, due to limitations of Core Animation."
+      },
+      {
+        "addr": "0x101e24f68",
+        "str": "length-delimited MMBuffer exceeds output capacity"
+      },
+      {
+        "addr": "0x101e24fb8",
+        "str": "length-delimited string exceeds output capacity"
+      },
+      {
+        "addr": "0x101e25878",
+        "str": "checkSizeLimit"
+      },
+      {
+        "addr": "0x101e25887",
+        "str": "[%s] itemSizeLimit %u: ignore value size %zu of key [%.*s] too large"
+      },
+      {
+        "addr": "0x101e25f5a",
+        "str": "looks like [%s] been downgrade & upgrade again"
+      },
+      {
+        "addr": "0x101e26db0",
+        "str": "Ad event store size limit reached. Clearing oldest events to free up space."
+      },
+      {
+        "addr": "0x101e277d0",
+        "str": "identifierForAdvertisers"
+      },
+      {
+        "addr": "0x101e28060",
+        "str": "latestAdvertisingIdsByNetworkSent(appUserID:)"
+      },
+      {
+        "addr": "0x101e28770",
+        "str": "{{ duration }} for {{ price }}"
+      },
+      {
+        "addr": "0x101e28790",
+        "str": "{{ price }} during {{ duration }}"
+      },
+      {
+        "addr": "0x101e287e0",
+        "str": "then {{ price }}"
+      },
+      {
+        "addr": "0x101e288c0",
+        "str": "{{ price }}. Expires on {{ date }} without changes."
+      },
+      {
+        "addr": "0x101e28920",
+        "str": "{{ price }} afterwards."
+      },
+      {
+        "addr": "0x101e28940",
+        "str": "Renews on {{ date }}. Last paid {{ price }}."
+      },
+      {
+        "addr": "0x101e28990",
+        "str": "Renews on {{ date }} for {{ price }}."
+      },
+      {
+        "addr": "0x101e289c0",
+        "str": "Expires on {{ date }} without further charges."
+      },
+      {
+        "addr": "0x101e289f0",
+        "str": "Paid {{ price }}."
+      },
+      {
+        "addr": "0x101e28c40",
+        "str": "Introductory Price"
+      },
+      {
+        "addr": "0x101e294d3",
+        "str": "current_price"
+      },
+      {
+        "addr": "0x101e29ab0",
+        "str": "introductory_price"
+      },
+      {
+        "addr": "0x101e29add",
+        "str": "paid_price"
+      },
+      {
+        "addr": "0x101e29dbf",
+        "str": "price_paid"
+      },
+      {
+        "addr": "0x101e29df0",
+        "str": "renews_on_date_for_price"
+      },
+      {
+        "addr": "0x101e29e20",
+        "str": "renews_on_date_with_last_paid_price"
+      },
+      {
+        "addr": "0x101e29e50",
+        "str": "price_afterwards"
+      },
+      {
+        "addr": "0x101e29e90",
+        "str": "price_expires_on_date_without_changes"
+      },
+      {
+        "addr": "0x101e2a000",
+        "str": "ios_promo_offer_button_regular_price"
+      },
+      {
+        "addr": "0x101e2a1f0",
+        "str": "paywall_components"
+      },
+      {
+        "addr": "0x101e2a420",
+        "str": "max_events_stored_limit_reached"
+      },
+      {
+        "addr": "0x101e2ae30",
+        "str": "onFileSizeIncreasedBeyondAutomaticSyncLimit()"
+      },
+      {
+        "addr": "0x101e2b6a0",
+        "str": "invalid_offer_price"
+      },
+      {
+        "addr": "0x101e2bb60",
+        "str": "paywall_revision"
+      },
+      {
+        "addr": "0x101e2bd20",
+        "str": "paywall_component_interacted"
+      },
+      {
+        "addr": "0x101e2bd40",
+        "str": "paywall_purchase_error"
+      },
+      {
+        "addr": "0x101e2bd60",
+        "str": "paywall_purchase_initiated"
+      },
+      {
+        "addr": "0x101e2bd80",
+        "str": "paywall_exit_offer"
+      },
+      {
+        "addr": "0x101e2bda0",
+        "str": "paywall_impression"
+      },
+      {
+        "addr": "0x101e2bde0",
+        "str": "custom_paywall_impression"
+      },
+      {
+        "addr": "0x101e2be00",
+        "str": "custom_paywall_event"
+      },
+      {
+        "addr": "0x101e2bf90",
+        "str": "paywall_event_store"
+      },
+      {
+        "addr": "0x101e2bfb0",
+        "str": "Event store size limit reached. Clearing oldest events to free up space."
+      },
+      {
+        "addr": "0x101e2c3a0",
+        "str": "paywalls"
+      },
+      {
+        "addr": "0x101e2c3b8",
+        "str": "customPaywalls"
+      },
+      {
+        "addr": "0x101e2de30",
+        "str": "RevenueCat.ProductPaidPrice"
+      },
+      {
+        "addr": "0x101e2e250",
+        "str": "webOrderLineItemId"
+      },
+      {
+        "addr": "0x101e2edf0",
+        "str": "price_amount_micros"
+      },
+      {
+        "addr": "0x101e2fb00",
+        "str": "Attribution error: identifierForAdvertisers is missing"
+      },
+      {
+        "addr": "0x101e32820",
+        "str": "Requested trial or introductory price eligibility with no identifiers. This is likely a program error."
+      },
+      {
+        "addr": "0x101e32ab0",
+        "str": "Priority flush rate-limited (max "
+      },
+      {
+        "addr": "0x101e33670",
+        "str": "Sync attributes and offerings rate limit reached:"
+      },
+      {
+        "addr": "0x101e346b0",
+        "str": "Fresh offerings fetch rate limit reached: "
+      },
+      {
+        "addr": "0x101e34700",
+        "str": "Skipping introductory price for simulated store product '"
+      },
+      {
+        "addr": "0x101e34740",
+        "str": "intro_price period_duration '"
+      },
+      {
+        "addr": "0x101e35d60",
+        "str": "Paywall contains malformed condition of type '"
+      },
+      {
+        "addr": "0x101e35dc0",
+        "str": "Paywall contains unrecognized condition type '"
+      },
+      {
+        "addr": "0x101e35f10",
+        "str": "Warming up paywall video cache: "
+      },
+      {
+        "addr": "0x101e35f70",
+        "str": "Couldn't deserialize PaywallEvent from storage. Error: "
+      },
+      {
+        "addr": "0x101e35fe0",
+        "str": "Couldn't serialize PaywallEvent to storage."
+      },
+      {
+        "addr": "0x101e36010",
+        "str": "Paywall event flush failed: "
+      },
+      {
+        "addr": "0x101e36030",
+        "str": "Paywall event flushing failed, will retry. Error: "
+      },
+      {
+        "addr": "0x101e36070",
+        "str": "Paywall event flush: posting "
+      },
+      {
+        "addr": "0x101e36090",
+        "str": "Paywall event flushing requested with empty store."
+      },
+      {
+        "addr": "0x101e360d0",
+        "str": "Paywall event flushing already in progress. Skipping."
+      },
+      {
+        "addr": "0x101e36300",
+        "str": "PurchasesOrchestrator: clearing paywall from purchase initiated event"
+      },
+      {
+        "addr": "0x101e36350",
+        "str": "PurchasesOrchestrator: caching paywall from purchase initiated event"
+      },
+      {
+        "addr": "0x101e364d0",
+        "str": "Error pre-fetching paywall image '"
+      },
+      {
+        "addr": "0x101e36500",
+        "str": "Warming up paywall fonts cache: "
+      },
+      {
+        "addr": "0x101e36530",
+        "str": "Warming up paywall images cache: "
+      },
+      {
+        "addr": "0x101e36a40",
+        "str": " with paywall session '"
+      },
+      {
+        "addr": "0x101e38ad0",
+        "str": "No pricing terms were found for product with productIdentifier "
+      },
+      {
+        "addr": "0x101e3b500",
+        "str": "post_paywall_events"
+      },
+      {
+        "addr": "0x101e3b520",
+        "str": "https://api-paywalls.revenuecat.com"
+      },
+      {
+        "addr": "0x101e3c2ef",
+        "str": "paywall_id"
+      },
+      {
+        "addr": "0x101e3c300",
+        "str": "paywall_session_id"
+      },
+      {
+        "addr": "0x101e3d32e",
+        "str": "paywall"
+      },
+      {
+        "addr": "0x101e3d340",
+        "str": "paywallComponents"
+      },
+      {
+        "addr": "0x101e3d360",
+        "str": "hasPaywallComponents"
+      },
+      {
+        "addr": "0x101e3e480",
+        "str": "web_paywall_link"
+      },
+      {
+        "addr": "0x101e3e900",
+        "str": "RevenueCat.CustomPaywallImpressionParams"
+      },
+      {
+        "addr": "0x101e3e930",
+        "str": "RevenueCat/EventsRequest+CustomPaywallImpression.swift"
+      },
+      {
+        "addr": "0x101e3e993",
+        "str": "paywall_cancel"
+      },
+      {
+        "addr": "0x101e3e9a2",
+        "str": "paywall_close"
+      },
+      {
+        "addr": "0x101e3e9b0",
+        "str": "RevenueCat/EventsRequest+Paywall.swift"
+      },
+      {
+        "addr": "0x101e3e9dc",
+        "str": "paywallId"
+      },
+      {
+        "addr": "0x101e3e9fb",
+        "str": "paywallRevision"
+      },
+      {
+        "addr": "0x101e3ec90",
+        "str": "paywallIdentifier"
+      },
+      {
+        "addr": "0x101e3eec0",
+        "str": "RevenueCat/PaywallCacheWarming.swift"
+      },
+      {
+        "addr": "0x101e3ef20",
+        "str": "warmUpPaywallAssetsCache(offerings:)"
+      },
+      {
+        "addr": "0x101e3ef50",
+        "str": "warmUpPaywallFontsCache(offerings:)"
+      },
+      {
+        "addr": "0x101e3f030",
+        "str": "RevenueCat/PaywallData+Localization.swift"
+      },
+      {
+        "addr": "0x101e3f360",
+        "str": "RevenueCat/PaywallFontManagerType.swift"
+      },
+      {
+        "addr": "0x101e3f630",
+        "str": "RevenueCat/CachingTrialOrIntroPriceEligibilityChecker.swift"
+      },
+      {
+        "addr": "0x101e3faf0",
+        "str": "startCheckout(package:paywall:previousSession:)"
+      },
+      {
+        "addr": "0x101e3fb20",
+        "str": "createSession(package:paywall:externalPurchaseTokenID:previousSession:)"
+      },
+      {
+        "addr": "0x101e3fd10",
+        "str": "Product does not have trial or introductory price."
+      },
+      {
+        "addr": "0x101e3fd50",
+        "str": "Not eligible for trial or introductory price."
+      },
+      {
+        "addr": "0x101e3fd80",
+        "str": "Eligible for trial or introductory price."
+      },
+      {
+        "addr": "0x101e40130",
+        "str": "init(identifier:serverDescription:metadata:paywall:paywallComponents:hasPaywallComponents:availablePackages:webCheckoutUrl:)"
+      },
+      {
+        "addr": "0x101e405cc",
+        "str": "price"
+      },
+      {
+        "addr": "0x101e40600",
+        "str": "introductoryPrice"
+      },
+      {
+        "addr": "0x101e40860",
+        "str": "introPriceString"
+      },
+      {
+        "addr": "0x101e40880",
+        "str": "presentedPaywall"
+      },
+      {
+        "addr": "0x101e40920",
+        "str": "localizedPriceString"
+      },
+      {
+        "addr": "0x101e41750",
+        "str": "purchase(sk1Product:payment:package:paywallEvent:quantity:wrapper:completion:)"
+      },
+      {
+        "addr": "0x101e417a0",
+        "str": "cachePurchaseData(presentedOfferingContext:paywallEvent:productIdentifier:)"
+      },
+      {
+        "addr": "0x101e428e0",
+        "str": "No base price found for product "
+      },
+      {
+        "addr": "0x101e42910",
+        "str": "Base price is required for test subscription products"
+      },
+      {
+        "addr": "0x101e42950",
+        "str": "buildIntroductoryDiscount(trial:introPrice:baseCurrency:locale:)"
+      },
+      {
+        "addr": "0x101e43690",
+        "str": "Can't initialize priceFormatter for SK2 product! Could not find the currency code"
+      },
+      {
+        "addr": "0x101e438f1",
+        "str": "    localizedPriceString: "
+      },
+      {
+        "addr": "0x101e43b60",
+        "str": "RevenueCat/TrialOrIntroPriceEligibilityChecker.swift"
+      },
+      {
+        "addr": "0x101e44f40",
+        "str": "RevenueCat/PaywallExtensions.swift"
+      },
+      {
+        "addr": "0x101e4aa00",
+        "str": "frameBorderAnimation"
+      },
+      {
+        "addr": "0x101e4b040",
+        "str": "init(id:originScale:originAngle:originFrame:gesScale:gesRotation:totalTranslationPoint:showBorder:)"
+      },
+      {
+        "addr": "0x101e4ca34",
+        "str": "Ordering"
+      },
+      {
+        "addr": "0x101e4ceae",
+        "str": "Popup"
+      },
+      {
+        "addr": "0x101e4fa93",
+        "str": "Unknown progression order in COD marker"
+      },
+      {
+        "addr": "0x101e5012f",
+        "str": "Not enough memory to take in charge SIZ marker"
+      },
+      {
+        "addr": "0x101e50539",
+        "str": "Cannot take in charge mct data within multiple MCT records"
+      },
+      {
+        "addr": "0x101e5059b",
+        "str": "Cannot take in charge multiple MCT markers"
+      },
+      {
+        "addr": "0x101e505fb",
+        "str": "Cannot take in charge multiple data spanning"
+      },
+      {
+        "addr": "0x101e5064f",
+        "str": "Cannot take in charge multiple collections"
+      },
+      {
+        "addr": "0x101e5067b",
+        "str": "Cannot take in charge collections other than array decorrelation"
+      },
+      {
+        "addr": "0x101e506bd",
+        "str": "Cannot take in charge collections with indix shuffle"
+      },
+      {
+        "addr": "0x101e506f3",
+        "str": "Cannot take in charge collections without same number of indixes"
+      },
+      {
+        "addr": "0x101e5074f",
+        "str": "Cannot take in charge multiple transformation stages."
+      },
+      {
+        "addr": "0x101e50ef9",
+        "str": "Implementation limitation: for palette mapping, pcol[%d] should be equal to %d, but is equal to %d."
+      },
+      {
+        "addr": "0x101e51e44",
+        "str": "Size of tile data exceeds system limits"
+      },
+      {
+        "addr": "0x101e51f77",
+        "str": "Size of code block data exceeds system limits"
+      },
+      {
+        "addr": "0x101e52c7e",
+        "str": "/Ordering"
+      },
+      {
+        "addr": "0x101e554cc",
+        "str": "-[MobClickInternal checkEventLimit]"
+      },
+      {
+        "addr": "0x101e56bd2",
+        "str": "SELECT * FROM %@ limit 1"
+      },
+      {
+        "addr": "0x101e58d55",
+        "str": "SELECT * FROM %@ order by __s limit 1"
+      },
+      {
+        "addr": "0x101e59cc9",
+        "str": "advertisingIdentifier"
+      },
+      {
+        "addr": "0x101e5aaa3",
+        "str": "Message too big.  Size limit is: %d Message size is: %d"
+      }
+    ]
+  },
+  {
+    "label": "分享扩展 ShareExtension",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\PlugIns\\ShareExtension.appex\\ShareExtension",
+    "size": 115696,
+    "objc_classes": 1,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [],
+    "D4_limit_constants": []
+  },
+  {
+    "label": "分享扩展 ShareUI",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\PlugIns\\ShareUI.appex\\ShareUI",
+    "size": 116048,
+    "objc_classes": 1,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [],
+    "D4_limit_constants": []
+  },
+  {
+    "label": "Framework AMSMB2 (阿里云盘SMB)",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Frameworks\\AMSMB2.framework\\AMSMB2",
+    "size": 818704,
+    "objc_classes": 0,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [
+      "SMB2_STATUS_ACCOUNT_EXPIRED",
+      "SMB2_STATUS_BAD_WORKING_SET_LIMIT",
+      "SMB2_STATUS_COMMITMENT_LIMIT",
+      "SMB2_STATUS_CONNECTION_COUNT_LIMIT",
+      "SMB2_STATUS_DOMAIN_LIMIT_EXCEEDED",
+      "SMB2_STATUS_FT_MISSING_MEMBER",
+      "SMB2_STATUS_INVALID_MEMBER",
+      "SMB2_STATUS_INVALID_QUOTA_LOWER",
+      "SMB2_STATUS_LICENSE_QUOTA_EXCEEDED",
+      "SMB2_STATUS_MEMBERS_PRIMARY_GROUP",
+      "SMB2_STATUS_MEMBER_IN_ALIAS",
+      "SMB2_STATUS_MEMBER_IN_GROUP",
+      "SMB2_STATUS_MEMBER_NOT_IN_ALIAS",
+      "SMB2_STATUS_MEMBER_NOT_IN_GROUP",
+      "SMB2_STATUS_MUTANT_LIMIT_EXCEEDED",
+      "SMB2_STATUS_NO_SUCH_MEMBER",
+      "SMB2_STATUS_PAGEFILE_QUOTA",
+      "SMB2_STATUS_PAGEFILE_QUOTA_EXCEEDED",
+      "SMB2_STATUS_PROFILING_AT_LIMIT",
+      "SMB2_STATUS_QUOTA_EXCEEDED",
+      "SMB2_STATUS_QUOTA_LIST_INCONSISTENT",
+      "SMB2_STATUS_REGISTRY_QUOTA_LIMIT",
+      "SMB2_STATUS_REMOTE_SESSION_LIMIT",
+      "SMB2_STATUS_SEMAPHORE_LIMIT_EXCEEDED",
+      "SMB2_STATUS_TRANSACTION_ABORTED",
+      "SMB2_STATUS_TRANSACTION_INVALID_ID",
+      "SMB2_STATUS_TRANSACTION_INVALID_TYPE",
+      "SMB2_STATUS_TRANSACTION_NO_MATCH",
+      "SMB2_STATUS_TRANSACTION_NO_RELEASE",
+      "SMB2_STATUS_TRANSACTION_RESPONDED",
+      "SMB2_STATUS_TRANSACTION_TIMED_OUT",
+      "SMB2_STATUS_WORKING_SET_QUOTA",
+      "STATUS_PASSWORD_EXPIRED"
+    ],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [
+      "AMSMB2"
+    ],
+    "D4_limit_constants": [
+      {
+        "addr": "0x6419a",
+        "str": "SMB2_STATUS_PAGEFILE_QUOTA"
+      },
+      {
+        "addr": "0x64640",
+        "str": "SMB2_STATUS_INVALID_QUOTA_LOWER"
+      },
+      {
+        "addr": "0x64849",
+        "str": "SMB2_STATUS_QUOTA_EXCEEDED"
+      },
+      {
+        "addr": "0x648a5",
+        "str": "SMB2_STATUS_SEMAPHORE_LIMIT_EXCEEDED"
+      },
+      {
+        "addr": "0x64945",
+        "str": "SMB2_STATUS_BAD_WORKING_SET_LIMIT"
+      },
+      {
+        "addr": "0x65334",
+        "str": "SMB2_STATUS_WORKING_SET_QUOTA"
+      },
+      {
+        "addr": "0x65910",
+        "str": "SMB2_STATUS_PROFILING_AT_LIMIT"
+      },
+      {
+        "addr": "0x65aa7",
+        "str": "SMB2_STATUS_DOMAIN_LIMIT_EXCEEDED"
+      },
+      {
+        "addr": "0x66395",
+        "str": "SMB2_STATUS_PAGEFILE_QUOTA_EXCEEDED"
+      },
+      {
+        "addr": "0x663b9",
+        "str": "SMB2_STATUS_COMMITMENT_LIMIT"
+      },
+      {
+        "addr": "0x66f23",
+        "str": "SMB2_STATUS_MUTANT_LIMIT_EXCEEDED"
+      },
+      {
+        "addr": "0x66fc8",
+        "str": "SMB2_STATUS_REMOTE_SESSION_LIMIT"
+      },
+      {
+        "addr": "0x6794a",
+        "str": "SMB2_STATUS_CONNECTION_COUNT_LIMIT"
+      },
+      {
+        "addr": "0x67a98",
+        "str": "SMB2_STATUS_REGISTRY_QUOTA_LIMIT"
+      },
+      {
+        "addr": "0x67af5",
+        "str": "SMB2_STATUS_LICENSE_QUOTA_EXCEEDED"
+      },
+      {
+        "addr": "0x67c80",
+        "str": "SMB2_STATUS_QUOTA_LIST_INCONSISTENT"
+      }
+    ]
+  },
+  {
+    "label": "Framework EncryptedZIP",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Frameworks\\EncryptedZIP.framework\\EncryptedZIP",
+    "size": 195824,
+    "objc_classes": 0,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [
+      "EncryptedZIP"
+    ],
+    "D4_limit_constants": []
+  },
+  {
+    "label": "Framework UMCommon (友盟)",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Frameworks\\UMCommon.framework\\UMCommon",
+    "size": 35488,
+    "objc_classes": 0,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [
+      "UMCommon"
+    ],
+    "D4_limit_constants": []
+  },
+  {
+    "label": "Framework UMDevice (友盟)",
+    "path": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Frameworks\\UMDevice.framework\\UMDevice",
+    "size": 35488,
+    "objc_classes": 0,
+    "D2_entitlement_methods": [],
+    "D3_swift_props": [],
+    "D5_state_keys": [],
+    "D6_api_endpoints": [],
+    "D6_vip_endpoints": [],
+    "D6_hosts": [
+      "crl.apple.com",
+      "ocsp.apple.com",
+      "www.apple.com"
+    ],
+    "D1_iap_sdks": [],
+    "D7_third_party": [
+      "UMDevice"
+    ],
+    "D4_limit_constants": []
+  }
+]

@@ -1,1 +1,1 @@
-c7e439a30f13f91186efbc741f2dd56e4b4d9df71f9265023c887ea20faaf23a *release/com.reader.book_3.4.1_pro_unlocked.ipa
+6e9dcb922a780953dca196948319bf8768fcf57431b8809df64c17170151195f *release/com.reader.book_3.4.1_pro_unlocked.ipa

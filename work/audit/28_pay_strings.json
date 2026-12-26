@@ -1,0 +1,150 @@
+[
+  {
+    "addr": "0x101dd2040",
+    "text": "漫画模式需要升级到专业版哦"
+  },
+  {
+    "addr": "0x101dd8190",
+    "text": "标签分组功能为专业版专享"
+  },
+  {
+    "addr": "0x101dd8420",
+    "text": "壁纸功能仅限于专业版使用哦。"
+  },
+  {
+    "addr": "0x101dd8450",
+    "text": "更换其他桌面图标需要升级到专业版"
+  },
+  {
+    "addr": "0x101dd8a50",
+    "text": "专业版服务协议"
+  },
+  {
+    "addr": "0x101dd8a70",
+    "text": "购买连续包月、连续包年和连续包年项目，将自动续订，iTunes 账户会在到期前24小时内扣费，在此之前，您可在 App Store 的账户设置中取消订阅。"
+  },
+  {
+    "addr": "0x101dd9360",
+    "text": "专业版解锁更多功能"
+  },
+  {
+    "addr": "0x101dd9380",
+    "text": "领取免费试用 3 天"
+  },
+  {
+    "addr": "0x101dd9950",
+    "text": "我们检测到当前的应用并非通过 App Store 官方渠道安装。为了保障所有用户的权益，以及遵守平台的分发政策，专业版功能仅对通过 App Store 安装的正式版本开放。如果这是误判，请尝试通过 App Store 重新安装我们的应用，以恢复您的专业版功能。"
+  },
+  {
+    "addr": "0x101dda1b0",
+    "text": "专业版服务仅限于申请账号自行使用；专业版用户服务期内禁止赠与、借用、作用、转让或售卖。否则PureLibro有权在未经通知的情况下取消转让账户、受让账户的专业版服务资格，由此带来的损失由专业版用户自行承担。"
+  },
+  {
+    "addr": "0x101ddac60",
+    "text": "会员免费体验"
+  },
+  {
+    "addr": "0x101ddcc80",
+    "text": "该功能必须升级到专业版才能使用哦"
+  },
+  {
+    "addr": "0x101ddcf90",
+    "text": "购买专业版后隐藏专业版入口"
+  },
+  {
+    "addr": "0x101dde5b0",
+    "text": "长时间无法连接网络，无法检验您的专业版状态。"
+  },
+  {
+    "addr": "0x101dde620",
+    "text": "为了确保您的专业版权益安全，请校准系统时间。"
+  },
+  {
+    "addr": "0x101dde670",
+    "text": "订阅：检测无网络次数 = "
+  },
+  {
+    "addr": "0x101dde9f0",
+    "text": "该分组/菜单仅限专业版使用。"
+  },
+  {
+    "addr": "0x101ddf810",
+    "text": "非专业版请将书籍加入到书库中，分组/菜单为专业版功能。"
+  },
+  {
+    "addr": "0x101de15b0",
+    "text": "^(?>\\R)(?<spacing>(?:\\h*+\\R)*+\\h*+)(?!修复|新增|优化|更新|升级|版本|发布|fixed\\b|added\\b|updated\\b)[\\p{L}“「『《\"].{5,200}?[。！？.!?][”」』\"]?\\h*+(?=\\R|$)(?<second>\\R(?:\\h*+\\R)*+\\h*+(?!修复|新增|优化|更新|升级|版本|发布|fixed\\b|added\\b|updated\\b)[\\p{L}“「『《\"].{5,200}?[。！？.!?][”」』\"]?\\h*+(?=\\R|$))?"
+  },
+  {
+    "addr": "0x101de1fe0",
+    "text": "谢谢|感谢|欢迎|点击|求(?:收藏|订阅|推荐|票|月票)|创?作者|目录|书名|版权|分割线|未完待续|\\d{4}年\\d{1,2}月\\d{1,2}日(?:首发|发表于|發表於)"
+  },
+  {
+    "addr": "0x101de2a10",
+    "text": "(?!是(?!否|谁|什)|为(?!什)|[十百千万亿]+元|元(?:一|每|钱|/|\\h|$)|千克|公斤|公里|[厘毫]米|毫升|米(?:高|长|宽|/|\\h|$)|(?:kg|km|cm|mm)\\b|小时|分钟|[天年月](?:前|后|\\h|$)|星期[一二三四五六日天]|(?:晴天?|阴天?|有雨|多云)\\h*$|版本(?:号|记录|介绍|\\h|$)|发布|升级说明|更新(?:说明|日志|公告)|修复|release\\b|version\\b)"
+  },
+  {
+    "addr": "0x101de5b10",
+    "text": "专业版设备激活数量限制"
+  },
+  {
+    "addr": "0x101de7a00",
+    "text": "书架特效仅限于专业版使用哦。"
+  },
+  {
+    "addr": "0x101dea2b0",
+    "text": "导入标签，标签分组仅限专业版，否则按未分组展示。\n请粘贴标签内容，格式如下："
+  },
+  {
+    "addr": "0x101e1a5b0",
+    "text": "AfterFirstUnlockThisDeviceOnly"
+  },
+  {
+    "addr": "0x101e1a5d0",
+    "text": "WhenUnlockedThisDeviceOnly"
+  },
+  {
+    "addr": "0x101e1a610",
+    "text": "AfterFirstUnlock"
+  },
+  {
+    "addr": "0x101e1df60",
+    "text": "Error returned if keychain database needs a schema migration but the device is locked, clients should wait for a device unlock notification and retry the command."
+  },
+  {
+    "addr": "0x101e2501f",
+    "text": "fail to try unlock first fd=%d, ret=%d, error:%s"
+  },
+  {
+    "addr": "0x101e250a9",
+    "text": "platformUnLock"
+  },
+  {
+    "addr": "0x101e250b8",
+    "text": "fail to unlock fd=%d, error:%d(%s)"
+  },
+  {
+    "addr": "0x101e26930",
+    "text": "fail to unlock %p while destroying, ret=%d, error=%s"
+  },
+  {
+    "addr": "0x101e269b1",
+    "text": "unlock"
+  },
+  {
+    "addr": "0x101e269b8",
+    "text": "attempt to unlock unowned lock %p"
+  },
+  {
+    "addr": "0x101e269da",
+    "text": "fail to unlock %p, ret=%d, error=%s"
+  },
+  {
+    "addr": "0x101e580b5",
+    "text": "screen_unlock"
+  },
+  {
+    "addr": "0x101e58172",
+    "text": "kUMInnerRemoteCfgUnlockLastTime"
+  }
+]

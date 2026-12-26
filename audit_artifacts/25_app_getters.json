@@ -1,0 +1,88 @@
+{
+  "bool_offsets": {
+    "isSubscription": 88,
+    "isTrial": 89,
+    "isSubscriptionActive": 90
+  },
+  "layout": [
+    {
+      "n": "uuid",
+      "o": 16,
+      "s": 16
+    },
+    {
+      "n": "revenuecatUserId",
+      "o": 32,
+      "s": 16
+    },
+    {
+      "n": "productId",
+      "o": 48,
+      "s": 16
+    },
+    {
+      "n": "latestPurchaseDate",
+      "o": 64,
+      "s": 8
+    },
+    {
+      "n": "expiredDate",
+      "o": 72,
+      "s": 16
+    },
+    {
+      "n": "isSubscription",
+      "o": 88,
+      "s": 1
+    },
+    {
+      "n": "isTrial",
+      "o": 89,
+      "s": 1
+    },
+    {
+      "n": "isSubscriptionActive",
+      "o": 90,
+      "s": 1
+    },
+    {
+      "n": "noNetWorkCount",
+      "o": 96,
+      "s": 8
+    },
+    {
+      "n": "illegalAccount",
+      "o": 104,
+      "s": 40
+    }
+  ],
+  "candidates": [
+    {
+      "prop": "isSubscription",
+      "offset": 88,
+      "getter": "0x100e7920c",
+      "callers_total": 0,
+      "callers_app": 0,
+      "app_callers": []
+    }
+  ],
+  "ranked": [
+    {
+      "calls": 10,
+      "offset": 144,
+      "getter": "0x10053fe18",
+      "app_callers": [
+        "0x100511688",
+        "0x100511904",
+        "0x100513a18",
+        "0x100514d20",
+        "0x100515050",
+        "0x1005157c4",
+        "0x10051678c",
+        "0x100517358",
+        "0x1005182fc",
+        "0x100535a94"
+      ]
+    }
+  ]
+}

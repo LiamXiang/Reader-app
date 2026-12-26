@@ -1,0 +1,123 @@
+{
+  "props": {
+    "isLocked": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x102246998",
+        "field_va": "0x1021dbbd6"
+      }
+    ],
+    "isVip": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x10224eff0",
+        "field_va": "0x1021e314b"
+      }
+    ],
+    "isSubscription": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x102258650",
+        "field_va": "0x1021ee6ff"
+      },
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x1022586d8",
+        "field_va": "0x1021ee6ff"
+      }
+    ],
+    "isTrial": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x102258650",
+        "field_va": "0x1021ee70e"
+      },
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x1022586d8",
+        "field_va": "0x1021ee70e"
+      }
+    ],
+    "isSubscriptionActive": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x102258650",
+        "field_va": "0x1021ee720"
+      },
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x1022586d8",
+        "field_va": "0x1021ee720"
+      }
+    ],
+    "canRestoreContentOffset": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x10227f2b8",
+        "field_va": "0x102212840"
+      }
+    ],
+    "checkPastPurchases": [
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x10228df90",
+        "field_va": "0x102220270"
+      }
+    ],
+    "hasSubscriptionMetadata": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x102290650",
+        "field_va": "0x1022228f0"
+      }
+    ],
+    "isInTrialPeriod": [
+      {
+        "mangledType": "SbSg",
+        "class_mangled": null,
+        "fd_va": "0x102290f58",
+        "field_va": "0x102223351"
+      },
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x102291050",
+        "field_va": "0x102223351"
+      },
+      {
+        "mangledType": "",
+        "class_mangled": null,
+        "fd_va": "0x102291270",
+        "field_va": "0x102223711"
+      }
+    ],
+    "isActive": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x1022a0190",
+        "field_va": "0x1022303b6"
+      }
+    ],
+    "willRenew": [
+      {
+        "mangledType": "Sb",
+        "class_mangled": null,
+        "fd_va": "0x1022a0190",
+        "field_va": "0x1022303bf"
+      }
+    ]
+  },
+  "candidates": []
+}

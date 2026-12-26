@@ -1,7 +1,7 @@
 {
   "binary": "C:\\Users\\xingyouchu\\WorkBuddy\\2026-12-26-19-02-01\\work\\extract\\Payload\\Reader.app\\Reader",
   "original_sha256": "47bfd0c910e0fa059ffe3aa89089000e90f67a593cf6c9276af00726a334345e",
-  "patched_sha256": "18f016392cd852cb26c184d6e6e7dcef416958a0c882ffdb5d937a4a1e5b41d8",
+  "patched_sha256": "3d906720260739e49c0a1cee6a9dda4cb3bc711e1e19119a3f430764547b6e27",
   "original_size": 44510944,
   "patched_size": 44510944,
   "patch_instruction": "mov w0, #1 ; ret  (0x52800020 / 0xD65F03C0)",
@@ -105,6 +105,39 @@
         "0xd65f03c0"
       ],
       "status": "OK"
+    },
+    {
+      "id": "APP-01",
+      "class": "Reader(MJMembers 会员状态)",
+      "selector": "isSubscriptionActive (Swift Bool getter)",
+      "vm": 4300471832,
+      "off": 5504536,
+      "why": "应用层专业版总闸门：读取会员对象 offset 0x90 的 Bool 状态，被 Reader 模块 10 处 cbz/cbnz 条件分支依赖，控制漫画模式/标签分组/壁纸/桌面图标/书架特效/分组菜单等本地功能",
+      "layer": "应用层功能闸门",
+      "before_insn": [
+        "0x39424000",
+        "0xd65f03c0"
+      ],
+      "after_insn": [
+        "0x52800020",
+        "0xd65f03c0"
+      ],
+      "before": "00404239c0035fd6",
+      "after": "20008052c0035fd6",
+      "status": "OK",
+      "gate_sites": [
+        "0x100511688",
+        "0x100511904",
+        "0x100513a18",
+        "0x100514d20",
+        "0x100515050",
+        "0x1005157c4",
+        "0x10051678c",
+        "0x100517358",
+        "0x1005182fc",
+        "0x100535a94"
+      ],
+      "gate_pattern": "bl getter -> cbz/cbnz (全部 10 处均为闸门模式)"
     }
   ]
 }
